@@ -8,12 +8,19 @@
 
 **¿Dónde se escapa el margen de una cadena retail y qué clientes están dejando de comprar?** Este reporte de seis páginas responde esa pregunta con 18 000 transacciones, un modelo en estrella y más de 25 medidas y columnas calculadas en DAX.
 
-<!--
-VISTA PREVIA: sube las capturas a docs/img/ y quita este comentario.
+## Vista previa
 
-![Resumen ejecutivo](docs/img/01-resumen.png)
-![Rentabilidad](docs/img/03-rentabilidad.png)
--->
+| | |
+|---|---|
+| ![Resumen ejecutivo](docs/img/01_resumen_ejecutivo.png) | ![Temporada y tienda](docs/img/02_temporada_tienda.png) |
+| **Resumen ejecutivo**: ventas, ticket, margen y crecimiento | **Temporada y tienda**: picos de campaña, tiendas y canal |
+| ![Rentabilidad](docs/img/03_rentabilidad.png) | ![Quiebres de stock](docs/img/04_quiebres_stock.png) |
+| **Rentabilidad**: margen real vs. ideal y pérdida por descuentos | **Quiebres de stock**: ventas perdidas por producto y tienda |
+| ![Devoluciones](docs/img/05_devoluciones.png) | |
+| **Devoluciones**: tasa por marca, categoría y motivo | |
+
+> Las capturas muestran filtros activos (por ejemplo, año 2024). Las seis páginas son interactivas en el archivo `.pbix`.
+
 
 ## Preguntas que responde
 
@@ -31,7 +38,7 @@ VISTA PREVIA: sube las capturas a docs/img/ y quita este comentario.
 Con los datos sintéticos del proyecto:
 
 - **Navidad y Black Friday** son la temporada con más ventas por día y también la de mayor descuento efectivo, cercano al **19 %**.
-- Ambos años repiten el mismo **pico de diciembre**.
+- Las ventas crecieron un **2,7 %** de 2023 a 2024 (de 768 K a 789 K); el negocio es muy estacional y ambos años repiten el mismo **pico de diciembre**.
 - El canal físico concentra alrededor del **81 %** de las ventas; aun así, la **tienda online es la que más vende individualmente**.
 - El margen global ronda el **52 %** y la tasa de devolución el **4,5 %**.
 
