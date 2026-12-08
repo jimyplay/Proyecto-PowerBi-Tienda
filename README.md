@@ -16,11 +16,10 @@
 | **Resumen ejecutivo**: ventas, ticket, margen y crecimiento | **Temporada y tienda**: picos de campaña, tiendas y canal |
 | ![Rentabilidad](docs/img/03_rentabilidad.png) | ![Quiebres de stock](docs/img/04_quiebres_stock.png) |
 | **Rentabilidad**: margen real vs. ideal y pérdida por descuentos | **Quiebres de stock**: ventas perdidas por producto y tienda |
-| ![Devoluciones](docs/img/05_devoluciones.png) | |
-| **Devoluciones**: tasa por marca, categoría y motivo | |
+| ![Devoluciones](docs/img/05_devoluciones.png) | ![Segmentación RFM](docs/img/06_segmentacion_rfm.png) |
+| **Devoluciones**: tasa por marca, categoría y motivo | **Segmentación RFM**: clientes por recencia, frecuencia y gasto |
 
-> Las capturas muestran filtros activos (por ejemplo, año 2024). Las seis páginas son interactivas en el archivo `.pbix`.
-
+> Las capturas son del reporte interactivo (`.pbix`) y algunas muestran un filtro activo, por ejemplo una región o un segmento.
 
 ## Preguntas que responde
 
@@ -40,7 +39,9 @@ Con los datos sintéticos del proyecto:
 - **Navidad y Black Friday** son la temporada con más ventas por día y también la de mayor descuento efectivo, cercano al **19 %**.
 - Las ventas crecieron un **2,7 %** de 2023 a 2024 (de 768 K a 789 K); el negocio es muy estacional y ambos años repiten el mismo **pico de diciembre**.
 - El canal físico concentra alrededor del **81 %** de las ventas; aun así, la **tienda online es la que más vende individualmente**.
-- El margen global ronda el **52 %** y la tasa de devolución el **4,5 %**.
+- El margen global es del **52,5 %**; los descuentos le restan unos **102 K** (cerca del 6,6 % de las ventas).
+- La tasa de quiebre de stock es de casi el **5 %** y deja unos **63 K** de ventas perdidas estimadas; Ropa y Belleza son las categorías más afectadas.
+- La tasa de devolución global es del **4,5 %**, con diferencias importantes por marca y por categoría.
 
 ## Qué demuestra este proyecto
 
