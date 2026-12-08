@@ -1,0 +1,93 @@
+ProductoID,Categoria,Subcategoria,Marca,CostoUnitario,PrecioUnitario
+P0001,Ropa,Camisetas,Norte,47.34,100.68
+P0002,Ropa,Camisetas,Andina,52.08,126.91
+P0003,Ropa,Camisetas,Kairo,9.27,25.68
+P0004,Ropa,Camisetas,Loom,46.62,118.57
+P0005,Ropa,Camisetas,Loom,11.17,23.91
+P0006,Ropa,Pantalones,Norte,24.76,67.15
+P0007,Ropa,Pantalones,Norte,40.06,103.65
+P0008,Ropa,Pantalones,Solstice,28.83,53.99
+P0009,Ropa,Vestidos,Andina,35.06,58.78
+P0010,Ropa,Vestidos,Norte,50.35,118.73
+P0011,Ropa,Vestidos,Loom,46.45,94.08
+P0012,Ropa,Chaquetas,Andina,58.36,155.92
+P0013,Ropa,Chaquetas,Loom,47.59,87.26
+P0014,Ropa,Chaquetas,Solstice,30.14,49.81
+P0015,Ropa,Ropa Interior,Umbra,12.64,30.58
+P0016,Ropa,Ropa Interior,Kairo,45.71,126.21
+P0017,Ropa,Ropa Interior,Andina,22.25,45.49
+P0018,Calzado,Zapatillas,Solstice,30.3,55.37
+P0019,Calzado,Zapatillas,Bravva,11.28,24.49
+P0020,Calzado,Zapatillas,Kairo,16.71,40.17
+P0021,Calzado,Sandalias,Loom,28.48,74.03
+P0022,Calzado,Sandalias,Bravva,43.21,85.33
+P0023,Calzado,Sandalias,Norte,50.61,129.85
+P0024,Calzado,Botas,Solstice,25.7,50.01
+P0025,Calzado,Botas,Norte,42.22,74.63
+P0026,Calzado,Botas,Bravva,15.19,24.44
+P0027,Calzado,Zapatos Formales,Kairo,48.07,115.26
+P0028,Calzado,Zapatos Formales,Andina,43.49,110.33
+P0029,Calzado,Zapatos Formales,Umbra,29.7,67.79
+P0030,Calzado,Zapatos Formales,Norte,11.83,20.55
+P0031,Electrónica,Audífonos,Norte,41.43,89.71
+P0032,Electrónica,Audífonos,Kairo,35.65,89.77
+P0033,Electrónica,Audífonos,Bravva,39.54,89.53
+P0034,Electrónica,Audífonos,Loom,35.32,69.39
+P0035,Electrónica,Cargadores,Norte,5.73,12.17
+P0036,Electrónica,Cargadores,Andina,16.02,33.49
+P0037,Electrónica,Cargadores,Loom,51.79,97.4
+P0038,Electrónica,Cargadores,Kairo,7.26,14.07
+P0039,Electrónica,Cargadores,Norte,20.44,48.94
+P0040,Electrónica,Smartwatch,Norte,35.19,89.41
+P0041,Electrónica,Smartwatch,Solstice,41.2,86.01
+P0042,Electrónica,Smartwatch,Kairo,49.59,89.28
+P0043,Electrónica,Parlantes,Bravva,5.27,9.0
+P0044,Electrónica,Parlantes,Vertex,44.45,95.76
+P0045,Electrónica,Parlantes,Bravva,13.03,28.68
+P0046,Electrónica,Parlantes,Bravva,12.53,30.52
+P0047,Hogar,Cocina,Kairo,28.98,59.62
+P0048,Hogar,Cocina,Norte,20.88,49.2
+P0049,Hogar,Cocina,Vertex,24.26,41.37
+P0050,Hogar,Decoración,Loom,10.61,29.22
+P0051,Hogar,Decoración,Vertex,54.88,133.89
+P0052,Hogar,Decoración,Umbra,18.89,52.19
+P0053,Hogar,Decoración,Solstice,47.61,117.13
+P0054,Hogar,Decoración,Kairo,29.16,56.18
+P0055,Hogar,Textil Hogar,Loom,9.4,25.22
+P0056,Hogar,Textil Hogar,Bravva,29.52,54.4
+P0057,Hogar,Textil Hogar,Andina,21.13,48.49
+P0058,Hogar,Textil Hogar,Loom,13.9,36.53
+P0059,Hogar,Textil Hogar,Andina,46.48,114.5
+P0060,Hogar,Organización,Solstice,28.2,66.35
+P0061,Hogar,Organización,Kairo,36.71,87.36
+P0062,Hogar,Organización,Norte,8.73,18.32
+P0063,Hogar,Organización,Loom,6.33,13.88
+P0064,Belleza,Cuidado Facial,Bravva,22.47,39.85
+P0065,Belleza,Cuidado Facial,Loom,9.79,22.57
+P0066,Belleza,Cuidado Facial,Umbra,13.55,36.72
+P0067,Belleza,Cuidado Facial,Solstice,36.54,73.67
+P0068,Belleza,Cuidado Facial,Umbra,37.09,60.36
+P0069,Belleza,Maquillaje,Kairo,57.68,125.67
+P0070,Belleza,Maquillaje,Vertex,47.83,81.28
+P0071,Belleza,Maquillaje,Loom,31.25,68.4
+P0072,Belleza,Perfumería,Kairo,56.52,129.21
+P0073,Belleza,Perfumería,Solstice,30.52,58.61
+P0074,Belleza,Perfumería,Solstice,22.57,50.21
+P0075,Belleza,Perfumería,Bravva,28.58,46.47
+P0076,Belleza,Perfumería,Loom,50.27,134.49
+P0077,Belleza,Cuidado Capilar,Umbra,11.85,26.84
+P0078,Belleza,Cuidado Capilar,Norte,10.08,24.26
+P0079,Belleza,Cuidado Capilar,Andina,19.75,47.23
+P0080,Deportes,Ropa Deportiva,Vertex,44.71,112.78
+P0081,Deportes,Ropa Deportiva,Vertex,10.03,27.07
+P0082,Deportes,Ropa Deportiva,Solstice,16.89,27.78
+P0083,Deportes,Accesorios Fitness,Norte,35.07,71.72
+P0084,Deportes,Accesorios Fitness,Solstice,50.47,129.7
+P0085,Deportes,Accesorios Fitness,Solstice,21.76,59.7
+P0086,Deportes,Accesorios Fitness,Umbra,20.29,45.0
+P0087,Deportes,Accesorios Fitness,Kairo,18.33,49.92
+P0088,Deportes,Balones,Andina,13.22,21.86
+P0089,Deportes,Balones,Norte,28.37,79.18
+P0090,Deportes,Balones,Kairo,53.93,134.73
+P0091,Deportes,Balones,Bravva,53.88,143.97
+P0092,Deportes,Balones,Norte,33.06,65.43

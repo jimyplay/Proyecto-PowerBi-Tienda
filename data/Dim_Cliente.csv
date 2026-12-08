@@ -1,0 +1,801 @@
+ClienteID,Nombre,Genero,Edad,Ciudad,Segmento,FechaRegistro
+C00001,Laura Cedeño,M,61.0,Arraiján,Regular,2020-12-17
+C00002,Carmen Quintero,M,25.0,Panamá,Nuevo,2020-05-01
+C00003,María Núñez,F,61.0,David,Frecuente,2023-09-24
+C00004,Fernando Castillo,F,65.0,Panamá,Regular,2021-03-16
+C00005,Fernando Sánchez,M,53.0,Chitré,Nuevo,2022-06-27
+C00006,Andrés Herrera,F,35.0,Panamá,VIP,2020-04-20
+C00007,Andrés Vargas,M,47.0,Chitré,Nuevo,2024-10-26
+C00008,Luis Ortega,F,20.0,La Chorrera,Regular,2022-09-29
+C00009,Jorge Castillo,F,66.0,Panamá,Frecuente,2024-08-28
+C00010,Patricia Rodríguez,M,,Panamá,Nuevo,2020-10-19
+C00011,Camila Morales,F,20.0,La Chorrera,Regular,2021-01-10
+C00012,Gabriela Rodríguez,F,59.0,Panamá,Frecuente,2023-01-20
+C00013,Ana Ortega,M,52.0,San Miguelito,Nuevo,2023-01-09
+C00014,Paola Herrera,M,50.0,Chitré,Regular,2023-12-15
+C00015,Rosa González,F,20.0,San Miguelito,Nuevo,2024-08-22
+C00016,Rosa Pérez,F,57.0,Panamá,Regular,2024-02-10
+C00017,Carlos Bethancourt,M,51.0,Panamá,Nuevo,2020-09-13
+C00018,Carlos Martínez,M,59.0,Panamá,VIP,2021-07-19
+C00019,Luis Bethancourt,F,61.0,Arraiján,Frecuente,2024-07-27
+C00020,Patricia Castillo,F,29.0,Panamá,Nuevo,2022-09-29
+C00021,Pedro Cedeño,F,28.0,Panamá,Regular,2024-05-03
+C00022,Juan Vargas,F,66.0,Panamá,Regular,2022-10-25
+C00023,Rafael Herrera,F,45.0,Arraiján,Frecuente,2020-03-31
+C00024,Diego Ortega,M,40.0,Panamá,Regular,2022-05-13
+C00025,Ricardo Quintero,F,32.0,La Chorrera,Nuevo,2024-02-15
+C00026,Ana Jiménez,F,51.0,David,Nuevo,2023-04-11
+C00027,Rosa Pérez,M,57.0,La Chorrera,VIP,2020-08-30
+C00028,Miguel Rodríguez,M,18.0,Arraiján,Regular,2021-01-18
+C00029,Eduardo Jiménez,F,46.0,La Chorrera,Frecuente,2024-04-09
+C00030,Eduardo Jiménez,M,69.0,Chitré,Regular,2024-11-24
+C00031,María Pérez,M,32.0,Panamá,VIP,2023-10-07
+C00032,Rafael González,M,32.0,Santiago,Nuevo,2020-06-28
+C00033,Rosa Pérez,F,63.0,San Miguelito,Nuevo,2023-02-05
+C00034,José Morales,F,21.0,San Miguelito,VIP,2024-02-23
+C00035,Carlos Jiménez,M,38.0,Chitré,VIP,2023-03-15
+C00036,Pedro Bethancourt,F,41.0,Arraiján,Regular,2022-12-21
+C00037,Juan Martínez,F,59.0,David,Regular,2022-05-03
+C00038,Daniela Bethancourt,F,24.0,San Miguelito,Regular,2021-03-23
+C00039,Rosa Bethancourt,M,40.0,San Miguelito,Regular,2021-05-27
+C00040,Paola Cedeño,M,25.0,Panamá,Nuevo,2023-09-24
+C00041,Juan Sánchez,F,58.0,Panamá,Frecuente,2020-05-07
+C00042,Ana Cedeño,M,50.0,Panamá,Nuevo,2020-06-03
+C00043,Sofía Cedeño,F,43.0,Panamá,Frecuente,2021-12-25
+C00044,Valentina Quintero,M,38.0,Panamá,Nuevo,2023-11-15
+C00045,Daniela González,M,25.0,Santiago,Nuevo,2023-04-15
+C00046,Isabella Sánchez,F,65.0,Panamá,Regular,2022-12-13
+C00047,José Reyes,F,51.0,Chitré,Regular,2022-09-02
+C00048,Daniela Morales,F,34.0,Colón,Regular,2020-07-21
+C00049,Paola Sánchez,M,39.0,Panamá,Nuevo,2021-08-29
+C00050,Rosa Vargas,M,55.0,Panamá,VIP,2020-05-25
+C00051,Juan Quintero,M,55.0,Panamá,Frecuente,2023-10-17
+C00052,Luis Cedeño,M,41.0,Arraiján,Frecuente,2023-10-03
+C00053,Carmen Núñez,F,33.0,Panamá,Nuevo,2021-04-16
+C00054,Ricardo Jiménez,M,52.0,San Miguelito,Regular,2021-06-19
+C00055,Carlos Quintero,F,,Chitré,Regular,2021-08-02
+C00056,Paola Sánchez,F,49.0,Arraiján,Regular,2024-06-12
+C00057,José Rodríguez,M,21.0,Panamá,Nuevo,2022-06-11
+C00058,Carlos Jiménez,M,42.0,Panamá,Nuevo,2023-10-24
+C00059,Carmen Cedeño,F,49.0,Panamá,Regular,2022-03-31
+C00060,Gabriela Bethancourt,F,67.0,Panamá,Nuevo,2023-06-29
+C00061,Juan Reyes,M,45.0,Panamá,Regular,2022-08-23
+C00062,José Castillo,M,35.0,San Miguelito,Nuevo,2021-05-24
+C00063,Diego Rodríguez,M,46.0,Chitré,Nuevo,2024-05-19
+C00064,Diego Núñez,F,27.0,San Miguelito,Regular,2023-07-19
+C00065,Paola Quintero,F,22.0,Colón,Regular,2023-11-06
+C00066,Laura Cedeño,F,53.0,Panamá,Regular,2024-09-28
+C00067,Rafael Bethancourt,M,69.0,Santiago,Regular,2021-03-30
+C00068,Luis Vargas,M,61.0,Colón,Frecuente,2020-06-16
+C00069,Laura Vargas,F,,La Chorrera,Regular,2022-11-29
+C00070,José González,F,20.0,Chitré,Regular,2021-08-18
+C00071,Daniela Morales,F,69.0,Panamá,VIP,2022-03-07
+C00072,José González,M,41.0,Panamá,Regular,2021-03-04
+C00073,Eduardo Bethancourt,M,33.0,Panamá,Frecuente,2021-12-29
+C00074,Fernando Castillo,F,64.0,Panamá,Frecuente,2021-12-19
+C00075,José Pérez,F,,Chitré,Nuevo,2021-10-02
+C00076,Carmen Pérez,M,56.0,Panamá,Regular,2023-09-18
+C00077,Camila Pérez,F,32.0,Santiago,Regular,2022-12-18
+C00078,Isabella Jiménez,M,69.0,San Miguelito,VIP,2022-05-16
+C00079,Diego Sánchez,F,,Panamá,Regular,2020-07-24
+C00080,Eduardo Jiménez,F,45.0,Panamá,Nuevo,2022-11-08
+C00081,Eduardo González,M,57.0,David,Regular,2020-11-15
+C00082,Camila Pérez,F,52.0,David,Nuevo,2021-07-27
+C00083,Valentina Morales,F,26.0,Panamá,Frecuente,2022-01-28
+C00084,Pedro Vargas,F,33.0,Panamá,Regular,2020-09-15
+C00085,Isabella Morales,F,36.0,David,Frecuente,2021-12-12
+C00086,Rosa Núñez,F,67.0,Panamá,Frecuente,2021-05-02
+C00087,Diego Martínez,F,55.0,Chitré,Regular,2024-04-01
+C00088,Isabella Herrera,F,37.0,Panamá,Regular,2024-04-19
+C00089,Ricardo Morales,F,56.0,Panamá,Frecuente,2020-01-09
+C00090,Jorge Pérez,M,56.0,San Miguelito,Frecuente,2023-01-05
+C00091,María Quintero,M,38.0,San Miguelito,Frecuente,2023-03-16
+C00092,Camila Sánchez,F,38.0,San Miguelito,Nuevo,2021-11-21
+C00093,Carlos Vargas,F,64.0,Panamá,Regular,2022-05-07
+C00094,Fernando Núñez,F,47.0,Arraiján,Nuevo,2023-12-14
+C00095,Luis Ortega,M,25.0,San Miguelito,Frecuente,2021-11-21
+C00096,Carlos Jiménez,M,55.0,San Miguelito,Regular,2020-04-27
+C00097,Sofía Herrera,F,48.0,Panamá,Regular,2021-11-11
+C00098,Carmen Quintero,F,44.0,Panamá,Nuevo,2021-04-08
+C00099,Patricia Herrera,F,55.0,Colón,Regular,2021-11-30
+C00100,Camila Rodríguez,F,65.0,Panamá,Frecuente,2021-02-24
+C00101,Isabella Herrera,M,35.0,Colón,Nuevo,2020-09-30
+C00102,Isabella Sánchez,F,39.0,Panamá,Nuevo,2024-12-05
+C00103,Luis Núñez,F,27.0,Arraiján,Frecuente,2020-08-23
+C00104,Ana Sánchez,F,51.0,San Miguelito,Frecuente,2023-07-14
+C00105,Daniela Martínez,F,38.0,Chitré,Nuevo,2023-08-04
+C00106,Pedro Herrera,F,35.0,San Miguelito,Nuevo,2023-02-02
+C00107,Camila Vargas,M,54.0,Panamá,VIP,2024-07-23
+C00108,Rafael Morales,F,,La Chorrera,Frecuente,2020-01-10
+C00109,Juan Núñez,M,42.0,Colón,Regular,2021-07-05
+C00110,Fernando Bethancourt,F,40.0,Santiago,Regular,2020-12-02
+C00111,Pedro González,M,31.0,Panamá,Nuevo,2022-11-20
+C00112,Carlos Cedeño,M,24.0,Colón,Nuevo,2023-03-07
+C00113,Pedro González,M,61.0,La Chorrera,Frecuente,2024-06-28
+C00114,María Morales,M,22.0,Colón,Nuevo,2021-11-24
+C00115,Jorge Martínez,M,34.0,Panamá,Nuevo,2021-03-06
+C00116,Andrés Núñez,M,52.0,David,Frecuente,2024-08-15
+C00117,Carmen Quintero,M,24.0,David,VIP,2023-05-14
+C00118,Patricia Cedeño,F,52.0,Arraiján,Frecuente,2023-10-29
+C00119,Patricia Rodríguez,F,,Panamá,Regular,2022-03-23
+C00120,Ana Pérez,F,52.0,Panamá,Regular,2022-03-28
+C00121,Rafael Martínez,M,33.0,La Chorrera,Regular,2021-12-11
+C00122,Patricia González,F,19.0,San Miguelito,Regular,2023-10-01
+C00123,Sofía Martínez,F,64.0,David,Regular,2021-01-19
+C00124,Valentina Martínez,M,34.0,San Miguelito,Regular,2024-11-17
+C00125,José Herrera,F,59.0,Panamá,Regular,2020-11-17
+C00126,Sofía González,F,28.0,David,Frecuente,2022-04-22
+C00127,Sofía Vargas,F,26.0,Panamá,VIP,2021-07-28
+C00128,Isabella Jiménez,F,58.0,Panamá,Nuevo,2023-03-19
+C00129,Isabella Sánchez,F,66.0,Colón,Regular,2023-05-28
+C00130,Sofía Cedeño,F,62.0,David,Nuevo,2024-08-05
+C00131,Camila Martínez,F,57.0,Chitré,Regular,2023-12-12
+C00132,Rosa Castillo,F,30.0,Panamá,Nuevo,2021-03-30
+C00133,Paola Castillo,F,65.0,Panamá,Nuevo,2021-01-12
+C00134,Valentina Rodríguez,M,52.0,Arraiján,Frecuente,2024-06-07
+C00135,Carmen Morales,F,26.0,Panamá,Regular,2022-06-10
+C00136,Paola Cedeño,M,24.0,Panamá,Frecuente,2020-06-27
+C00137,Paola Jiménez,M,63.0,Panamá,Nuevo,2024-02-16
+C00138,Pedro Castillo,F,32.0,San Miguelito,Nuevo,2023-03-30
+C00139,Paola Sánchez,F,57.0,La Chorrera,Regular,2020-02-16
+C00140,Diego González,F,25.0,Santiago,Nuevo,2023-12-01
+C00141,Gabriela Jiménez,M,32.0,David,Nuevo,2023-01-14
+C00142,Juan Quintero,M,32.0,Panamá,VIP,2023-01-27
+C00143,Sofía Herrera,M,32.0,Panamá,Nuevo,2024-04-29
+C00144,Paola Jiménez,F,53.0,San Miguelito,Nuevo,2022-06-24
+C00145,Rosa Rodríguez,M,65.0,Panamá,Regular,2022-04-22
+C00146,Isabella Vargas,F,65.0,Panamá,Regular,2023-02-01
+C00147,Diego Morales,M,56.0,Panamá,Regular,2020-12-27
+C00148,Pedro Pérez,F,,Panamá,Regular,2020-10-04
+C00149,Jorge Núñez,M,67.0,San Miguelito,Frecuente,2024-03-21
+C00150,Sofía Reyes,M,46.0,David,Nuevo,2021-01-28
+C00151,Isabella Morales,F,46.0,Panamá,Regular,2022-07-10
+C00152,María Sánchez,M,54.0,San Miguelito,Regular,2021-05-08
+C00153,Pedro Castillo,F,57.0,Santiago,Frecuente,2021-02-25
+C00154,Eduardo Núñez,M,67.0,David,Regular,2022-12-28
+C00155,José Sánchez,F,48.0,La Chorrera,Regular,2024-01-05
+C00156,Camila Cedeño,M,49.0,Panamá,Nuevo,2022-03-18
+C00157,Sofía Morales,F,56.0,La Chorrera,Nuevo,2020-09-10
+C00158,Valentina Sánchez,M,31.0,Panamá,Nuevo,2021-03-22
+C00159,Diego Vargas,M,34.0,Panamá,Frecuente,2020-10-27
+C00160,Pedro González,M,50.0,Panamá,Nuevo,2024-05-31
+C00161,Rafael Cedeño,M,21.0,San Miguelito,Frecuente,2021-08-06
+C00162,María Vargas,M,34.0,Panamá,Nuevo,2021-11-14
+C00163,Sofía Cedeño,M,55.0,Panamá,Frecuente,2020-05-09
+C00164,Carlos Morales,F,68.0,Santiago,Frecuente,2022-03-25
+C00165,Camila Morales,M,45.0,Panamá,Nuevo,2024-07-27
+C00166,Isabella Sánchez,F,38.0,Panamá,Nuevo,2022-01-18
+C00167,Daniela Herrera,M,40.0,Panamá,Nuevo,2023-04-04
+C00168,Fernando Herrera,F,53.0,Panamá,Frecuente,2020-11-28
+C00169,Isabella Cedeño,M,46.0,Panamá,Nuevo,2020-09-18
+C00170,Miguel Reyes,M,19.0,Panamá,Regular,2023-08-29
+C00171,Rafael Herrera,F,46.0,Panamá,Regular,2020-04-30
+C00172,Patricia Martínez,F,38.0,Santiago,Frecuente,2022-03-30
+C00173,Juan Cedeño,M,54.0,Chitré,Regular,2021-08-01
+C00174,Isabella Reyes,M,63.0,San Miguelito,Regular,2020-01-30
+C00175,Isabella Castillo,F,68.0,Colón,VIP,2022-08-28
+C00176,Camila Herrera,M,49.0,La Chorrera,Nuevo,2024-10-27
+C00177,Diego Rodríguez,M,36.0,Arraiján,Frecuente,2020-05-06
+C00178,Laura Herrera,F,41.0,Colón,Nuevo,2024-01-30
+C00179,Juan Cedeño,F,27.0,La Chorrera,Regular,2022-09-12
+C00180,Paola Morales,F,66.0,Chitré,Frecuente,2023-08-14
+C00181,Ricardo Quintero,M,62.0,Santiago,Regular,2020-06-25
+C00182,Ricardo Vargas,F,62.0,San Miguelito,Regular,2024-05-06
+C00183,Fernando Bethancourt,M,35.0,Panamá,Nuevo,2020-01-21
+C00184,Paola Castillo,M,34.0,Panamá,Regular,2024-07-14
+C00185,Isabella Pérez,F,62.0,San Miguelito,Regular,2023-04-16
+C00186,Laura Morales,M,46.0,San Miguelito,Regular,2021-09-08
+C00187,Carlos Jiménez,M,54.0,Panamá,Regular,2020-01-13
+C00188,Isabella Herrera,F,43.0,San Miguelito,Regular,2023-01-21
+C00189,Rosa Vargas,F,41.0,San Miguelito,Regular,2020-06-08
+C00190,Luis Rodríguez,F,50.0,La Chorrera,Nuevo,2023-01-17
+C00191,José Jiménez,F,60.0,Panamá,Regular,2023-11-13
+C00192,Gabriela Pérez,F,35.0,Panamá,Nuevo,2021-05-03
+C00193,Ricardo Cedeño,M,60.0,Santiago,Frecuente,2021-03-12
+C00194,Andrés Vargas,F,30.0,La Chorrera,Regular,2021-02-09
+C00195,Rafael Reyes,F,38.0,Arraiján,Nuevo,2021-02-14
+C00196,Gabriela Reyes,M,65.0,La Chorrera,Regular,2020-07-27
+C00197,Rosa Martínez,M,67.0,La Chorrera,Frecuente,2021-04-01
+C00198,Andrés Rodríguez,M,66.0,Panamá,Nuevo,2023-04-19
+C00199,Jorge Sánchez,M,34.0,Panamá,Nuevo,2021-07-06
+C00200,Jorge Cedeño,F,61.0,Panamá,Nuevo,2023-11-27
+C00201,Rosa Castillo,F,66.0,Colón,Nuevo,2024-02-05
+C00202,Paola Quintero,M,68.0,Chitré,Frecuente,2023-10-22
+C00203,José Jiménez,M,19.0,Panamá,VIP,2022-09-12
+C00204,Ana Quintero,M,56.0,San Miguelito,Nuevo,2021-07-31
+C00205,Luis Quintero,F,69.0,Panamá,Frecuente,2024-08-25
+C00206,Isabella Morales,M,57.0,Panamá,Nuevo,2021-01-10
+C00207,Jorge Quintero,M,30.0,Panamá,Regular,2022-04-28
+C00208,Camila Cedeño,F,57.0,Panamá,Frecuente,2022-04-08
+C00209,Patricia Quintero,M,23.0,Chitré,Regular,2023-09-24
+C00210,Carmen Bethancourt,M,42.0,Panamá,Nuevo,2022-09-26
+C00211,Ricardo Núñez,F,50.0,La Chorrera,Regular,2023-12-31
+C00212,Jorge Jiménez,F,41.0,David,VIP,2024-08-06
+C00213,Andrés Núñez,M,54.0,Panamá,Nuevo,2021-12-14
+C00214,Jorge Bethancourt,F,30.0,Panamá,Nuevo,2024-05-17
+C00215,Andrés Jiménez,F,49.0,La Chorrera,Nuevo,2020-11-06
+C00216,Pedro Quintero,F,51.0,Panamá,Regular,2024-07-31
+C00217,Carlos Herrera,F,50.0,Chitré,Regular,2020-11-21
+C00218,Rosa Núñez,M,33.0,Panamá,Frecuente,2024-04-02
+C00219,Miguel Morales,M,33.0,David,Frecuente,2021-12-13
+C00220,Patricia Pérez,F,31.0,La Chorrera,Frecuente,2024-10-28
+C00221,Luis Martínez,M,42.0,Panamá,Frecuente,2020-08-24
+C00222,Rosa Reyes,M,,Panamá,Nuevo,2022-04-30
+C00223,Rafael Martínez,F,36.0,Arraiján,Regular,2024-07-05
+C00224,Rafael Vargas,M,39.0,Panamá,Nuevo,2020-03-27
+C00225,Carlos Cedeño,F,32.0,Panamá,Regular,2021-04-29
+C00226,Valentina Morales,M,29.0,Panamá,VIP,2020-06-01
+C00227,Patricia Quintero,M,52.0,Panamá,Regular,2021-08-09
+C00228,Valentina González,M,60.0,Santiago,VIP,2021-12-14
+C00229,Juan Cedeño,F,33.0,Santiago,Regular,2023-02-04
+C00230,Diego Rodríguez,M,62.0,Panamá,Regular,2021-04-15
+C00231,Jorge Reyes,F,47.0,La Chorrera,Regular,2020-10-16
+C00232,Gabriela Rodríguez,F,26.0,Panamá,Nuevo,2020-11-06
+C00233,Sofía Herrera,F,37.0,Panamá,Nuevo,2024-09-10
+C00234,Jorge Reyes,M,18.0,Colón,Regular,2024-10-07
+C00235,Valentina Jiménez,F,20.0,Arraiján,Nuevo,2021-02-08
+C00236,Gabriela Jiménez,M,35.0,Panamá,VIP,2020-12-23
+C00237,Pedro Cedeño,M,41.0,Panamá,Nuevo,2020-04-09
+C00238,Gabriela Rodríguez,F,59.0,San Miguelito,Nuevo,2024-10-18
+C00239,Diego Morales,F,24.0,Santiago,Frecuente,2023-07-14
+C00240,Isabella Reyes,F,61.0,Panamá,Nuevo,2023-10-22
+C00241,Daniela Castillo,M,30.0,Panamá,Frecuente,2021-06-14
+C00242,Ricardo Martínez,M,25.0,David,Frecuente,2023-03-17
+C00243,Camila Rodríguez,F,54.0,Panamá,Nuevo,2020-04-19
+C00244,Diego Rodríguez,M,58.0,Panamá,Regular,2023-05-20
+C00245,Carlos Cedeño,F,49.0,Panamá,Regular,2022-11-25
+C00246,Luis Quintero,M,24.0,Panamá,Frecuente,2021-08-28
+C00247,Carmen González,M,23.0,San Miguelito,Frecuente,2023-07-22
+C00248,Pedro Reyes,M,38.0,La Chorrera,Frecuente,2023-03-27
+C00249,Miguel Vargas,M,41.0,Colón,Regular,2022-03-13
+C00250,Ricardo Morales,M,69.0,David,Regular,2020-12-07
+C00251,Miguel Reyes,F,32.0,Arraiján,Regular,2020-02-13
+C00252,Pedro Cedeño,F,28.0,Panamá,VIP,2024-09-09
+C00253,Pedro Pérez,F,67.0,Panamá,Regular,2021-05-29
+C00254,Gabriela Rodríguez,F,26.0,Chitré,Regular,2021-07-05
+C00255,Daniela González,M,19.0,Panamá,Regular,2023-05-29
+C00256,Sofía Jiménez,M,39.0,David,Frecuente,2021-04-11
+C00257,Andrés Pérez,M,38.0,Santiago,VIP,2021-11-17
+C00258,Jorge González,F,50.0,Panamá,Nuevo,2023-07-23
+C00259,Jorge Rodríguez,M,63.0,San Miguelito,Nuevo,2022-12-23
+C00260,Rosa Vargas,F,66.0,Panamá,Regular,2023-04-14
+C00261,María Martínez,F,33.0,Panamá,Regular,2020-01-09
+C00262,Rosa Martínez,M,69.0,San Miguelito,Regular,2022-04-04
+C00263,Gabriela Sánchez,M,50.0,Panamá,Nuevo,2022-05-18
+C00264,Eduardo Vargas,M,21.0,Santiago,Regular,2023-03-01
+C00265,Ricardo Núñez,F,66.0,Chitré,Regular,2020-10-03
+C00266,Jorge Ortega,M,25.0,Santiago,Regular,2020-10-18
+C00267,Carmen Sánchez,F,48.0,Panamá,Regular,2023-10-24
+C00268,Jorge Castillo,M,59.0,Panamá,Frecuente,2023-05-15
+C00269,Laura Sánchez,M,30.0,Panamá,Regular,2024-01-22
+C00270,Eduardo Rodríguez,F,32.0,Panamá,Frecuente,2021-05-09
+C00271,Laura Reyes,F,42.0,Chitré,Regular,2024-12-27
+C00272,Diego Vargas,F,64.0,Panamá,Regular,2021-05-13
+C00273,Carlos Jiménez,M,29.0,Panamá,Regular,2023-04-04
+C00274,Ana Herrera,F,52.0,La Chorrera,Nuevo,2020-10-23
+C00275,Isabella Sánchez,M,41.0,Panamá,Nuevo,2024-08-05
+C00276,Paola González,M,23.0,Panamá,Regular,2021-08-30
+C00277,Sofía Cedeño,M,54.0,Panamá,Frecuente,2024-01-06
+C00278,Isabella Ortega,F,61.0,Colón,Regular,2021-08-28
+C00279,Carlos Morales,M,47.0,Santiago,Nuevo,2023-12-15
+C00280,María Cedeño,F,27.0,Panamá,Regular,2022-04-09
+C00281,Gabriela Sánchez,M,26.0,Chitré,Nuevo,2020-04-24
+C00282,Valentina Ortega,M,40.0,La Chorrera,Frecuente,2020-12-13
+C00283,Andrés Quintero,M,44.0,La Chorrera,Frecuente,2023-06-02
+C00284,Rafael Martínez,M,46.0,Panamá,Regular,2020-12-18
+C00285,Valentina Castillo,F,30.0,Panamá,Regular,2021-05-18
+C00286,Daniela Núñez,F,44.0,La Chorrera,Regular,2022-09-16
+C00287,Camila Bethancourt,F,33.0,Panamá,Regular,2021-04-07
+C00288,Ricardo Cedeño,F,53.0,Colón,Frecuente,2020-08-23
+C00289,Daniela Núñez,F,59.0,Santiago,Frecuente,2023-02-14
+C00290,Miguel Jiménez,F,51.0,Panamá,Regular,2023-06-12
+C00291,Carlos Núñez,F,18.0,Santiago,Regular,2023-09-01
+C00292,Ricardo Jiménez,F,69.0,Chitré,Nuevo,2024-09-20
+C00293,Jorge Quintero,F,19.0,David,Nuevo,2020-08-15
+C00294,Eduardo Reyes,M,69.0,Panamá,Nuevo,2022-02-18
+C00295,Miguel Rodríguez,M,19.0,La Chorrera,Regular,2021-03-03
+C00296,Gabriela Morales,F,44.0,San Miguelito,VIP,2024-07-04
+C00297,Carmen Bethancourt,F,23.0,David,Regular,2022-09-13
+C00298,Juan Ortega,F,22.0,La Chorrera,Nuevo,2020-06-28
+C00299,Paola Núñez,M,53.0,David,Nuevo,2023-06-18
+C00300,Miguel Núñez,F,55.0,Panamá,Regular,2020-03-19
+C00301,Camila Núñez,F,24.0,Panamá,Frecuente,2021-05-15
+C00302,Patricia Rodríguez,F,68.0,Panamá,Regular,2023-08-10
+C00303,Fernando Vargas,F,34.0,San Miguelito,Frecuente,2022-07-13
+C00304,Carlos Jiménez,F,34.0,San Miguelito,Frecuente,2023-10-22
+C00305,Daniela Cedeño,M,33.0,Colón,Nuevo,2022-11-09
+C00306,Gabriela Jiménez,M,41.0,Panamá,Regular,2024-03-20
+C00307,Rafael Bethancourt,M,27.0,Santiago,VIP,2022-10-24
+C00308,Andrés Bethancourt,M,40.0,Chitré,Regular,2020-04-13
+C00309,Ricardo Rodríguez,M,28.0,Panamá,Nuevo,2020-05-10
+C00310,Carlos Herrera,F,20.0,David,VIP,2023-11-20
+C00311,Rosa Reyes,M,37.0,David,Frecuente,2020-03-11
+C00312,Rafael Jiménez,F,52.0,San Miguelito,Regular,2021-11-18
+C00313,Laura Ortega,F,57.0,Panamá,Regular,2020-01-30
+C00314,Gabriela Ortega,M,36.0,Santiago,Nuevo,2021-07-08
+C00315,Valentina Morales,F,,Arraiján,Frecuente,2022-12-23
+C00316,Sofía Quintero,F,58.0,David,Regular,2020-11-12
+C00317,Pedro Herrera,M,53.0,Chitré,Nuevo,2022-05-01
+C00318,Pedro Jiménez,M,61.0,Arraiján,Regular,2024-12-24
+C00319,Ana Vargas,M,65.0,Panamá,VIP,2020-05-08
+C00320,Miguel Sánchez,F,60.0,Colón,Frecuente,2020-04-26
+C00321,Daniela Castillo,F,66.0,San Miguelito,Nuevo,2021-05-10
+C00322,Juan Vargas,M,39.0,Arraiján,Nuevo,2024-02-19
+C00323,Daniela Bethancourt,F,38.0,Panamá,VIP,2022-01-11
+C00324,Pedro Herrera,M,34.0,Panamá,VIP,2023-03-14
+C00325,Ana Vargas,F,30.0,La Chorrera,Regular,2020-03-02
+C00326,Laura Jiménez,F,56.0,Panamá,Regular,2023-09-04
+C00327,Sofía Castillo,F,55.0,Santiago,Regular,2020-05-03
+C00328,Laura Rodríguez,M,59.0,Panamá,Regular,2023-07-24
+C00329,Rafael Martínez,F,26.0,Arraiján,Nuevo,2020-09-27
+C00330,Pedro González,F,43.0,La Chorrera,Nuevo,2024-04-17
+C00331,José Herrera,F,29.0,Panamá,Nuevo,2021-06-25
+C00332,Rafael Martínez,F,64.0,Santiago,Frecuente,2020-12-01
+C00333,Andrés Bethancourt,F,31.0,Panamá,Nuevo,2021-09-07
+C00334,Ana Rodríguez,M,25.0,Colón,Nuevo,2020-01-02
+C00335,Eduardo Herrera,F,47.0,David,Regular,2020-10-28
+C00336,Gabriela Bethancourt,M,63.0,La Chorrera,Nuevo,2022-12-29
+C00337,Ricardo Morales,M,65.0,Panamá,Nuevo,2021-07-03
+C00338,Carmen González,F,22.0,Panamá,Regular,2021-10-08
+C00339,Pedro Bethancourt,F,34.0,David,Regular,2024-01-14
+C00340,Ana Pérez,M,25.0,San Miguelito,Regular,2020-08-14
+C00341,Diego Bethancourt,F,34.0,San Miguelito,Frecuente,2021-12-24
+C00342,Carlos González,F,45.0,Panamá,Nuevo,2020-12-06
+C00343,Luis Martínez,M,32.0,Panamá,Frecuente,2022-06-01
+C00344,Paola Herrera,M,21.0,La Chorrera,Frecuente,2021-08-29
+C00345,Carlos Jiménez,M,44.0,Panamá,Frecuente,2020-03-25
+C00346,Ana Cedeño,F,20.0,Panamá,Regular,2020-05-08
+C00347,Camila Jiménez,M,29.0,Chitré,Regular,2024-04-06
+C00348,Jorge Reyes,M,18.0,Panamá,Regular,2020-04-13
+C00349,Ricardo Quintero,F,22.0,David,Regular,2023-12-01
+C00350,Laura Cedeño,M,40.0,Panamá,Nuevo,2024-07-31
+C00351,Laura González,F,62.0,La Chorrera,VIP,2022-05-01
+C00352,Camila Sánchez,F,58.0,David,Regular,2021-07-24
+C00353,Jorge Vargas,F,23.0,La Chorrera,Frecuente,2023-11-19
+C00354,Andrés Vargas,F,19.0,Panamá,Regular,2024-11-29
+C00355,Pedro Pérez,F,35.0,San Miguelito,Nuevo,2020-08-08
+C00356,Carmen Jiménez,M,51.0,Santiago,Regular,2024-10-27
+C00357,Carmen Pérez,M,56.0,Panamá,Regular,2024-09-20
+C00358,Carmen Rodríguez,M,60.0,Panamá,Regular,2020-09-17
+C00359,Valentina Quintero,M,35.0,Panamá,Regular,2020-04-10
+C00360,Rafael Bethancourt,M,26.0,Arraiján,Nuevo,2023-07-30
+C00361,Laura González,F,19.0,David,Regular,2020-05-21
+C00362,Rosa Herrera,F,25.0,Colón,Regular,2023-01-02
+C00363,Rafael Herrera,F,21.0,David,VIP,2020-04-28
+C00364,Rafael Quintero,F,62.0,San Miguelito,Nuevo,2023-06-15
+C00365,Carlos Jiménez,M,31.0,San Miguelito,Regular,2021-02-27
+C00366,Pedro Vargas,F,60.0,Panamá,Nuevo,2020-06-24
+C00367,Valentina Sánchez,F,46.0,Colón,Regular,2020-05-01
+C00368,Patricia Jiménez,F,46.0,Panamá,Regular,2020-12-10
+C00369,Andrés Martínez,F,41.0,La Chorrera,Regular,2022-09-14
+C00370,Pedro Martínez,M,60.0,La Chorrera,VIP,2020-05-20
+C00371,Carlos González,F,20.0,Panamá,Nuevo,2024-01-05
+C00372,Carmen Herrera,F,22.0,Colón,Regular,2023-01-08
+C00373,Camila Herrera,F,40.0,Panamá,Nuevo,2021-06-27
+C00374,Ricardo Sánchez,F,38.0,Arraiján,Nuevo,2024-12-07
+C00375,Ricardo Herrera,M,46.0,Chitré,Regular,2023-04-18
+C00376,Rafael Reyes,F,56.0,Chitré,Nuevo,2023-05-12
+C00377,Pedro Bethancourt,F,48.0,Panamá,Regular,2020-11-13
+C00378,Ricardo Pérez,F,31.0,Panamá,Regular,2023-07-22
+C00379,Camila González,M,35.0,Panamá,Frecuente,2022-10-18
+C00380,Valentina Morales,M,57.0,Panamá,Regular,2024-12-03
+C00381,Camila Núñez,M,28.0,Panamá,Regular,2022-05-23
+C00382,María Pérez,M,44.0,Panamá,Regular,2023-05-23
+C00383,Rosa Rodríguez,M,46.0,Arraiján,Nuevo,2021-09-15
+C00384,Jorge Núñez,F,57.0,Panamá,Nuevo,2020-03-14
+C00385,Eduardo González,F,55.0,Panamá,Regular,2020-08-21
+C00386,Jorge Castillo,F,42.0,La Chorrera,VIP,2024-05-03
+C00387,Gabriela Quintero,F,34.0,Colón,Nuevo,2023-09-10
+C00388,Pedro Castillo,M,37.0,Santiago,Regular,2021-10-28
+C00389,Eduardo Cedeño,F,39.0,Colón,Frecuente,2023-06-28
+C00390,Andrés Bethancourt,M,29.0,La Chorrera,Frecuente,2020-01-08
+C00391,Carlos Bethancourt,M,50.0,Colón,Regular,2020-03-08
+C00392,Sofía Cedeño,F,28.0,San Miguelito,Regular,2022-07-15
+C00393,Miguel Morales,M,51.0,David,Regular,2023-02-15
+C00394,Isabella Sánchez,M,57.0,Panamá,Frecuente,2024-09-07
+C00395,Carmen Morales,M,68.0,Panamá,Nuevo,2023-10-19
+C00396,Valentina Bethancourt,F,24.0,San Miguelito,VIP,2021-04-15
+C00397,Laura Reyes,F,57.0,Panamá,Nuevo,2024-01-29
+C00398,Jorge González,F,22.0,Santiago,Frecuente,2022-06-16
+C00399,Ricardo Pérez,F,35.0,Panamá,Nuevo,2024-02-18
+C00400,Miguel Núñez,F,27.0,Panamá,Nuevo,2020-11-13
+C00401,Miguel Sánchez,M,26.0,Panamá,Nuevo,2020-02-17
+C00402,Jorge Reyes,M,27.0,La Chorrera,Regular,2020-04-15
+C00403,Fernando Rodríguez,F,20.0,Panamá,Regular,2024-12-15
+C00404,Isabella Quintero,F,60.0,David,Nuevo,2020-05-27
+C00405,Valentina González,F,21.0,La Chorrera,Regular,2024-09-12
+C00406,Juan Ortega,F,38.0,Panamá,Regular,2023-08-21
+C00407,Camila Bethancourt,M,54.0,Santiago,Frecuente,2020-09-23
+C00408,Andrés Quintero,F,69.0,Panamá,Frecuente,2024-04-27
+C00409,Jorge González,F,,Panamá,Regular,2020-09-20
+C00410,Juan Núñez,M,25.0,David,Nuevo,2020-09-18
+C00411,Patricia Martínez,F,69.0,Chitré,Nuevo,2022-11-17
+C00412,Laura Quintero,F,51.0,Panamá,Frecuente,2021-06-10
+C00413,Rafael Bethancourt,M,27.0,San Miguelito,Nuevo,2021-06-15
+C00414,Ana Rodríguez,M,41.0,Panamá,Regular,2020-12-22
+C00415,Andrés Jiménez,M,65.0,San Miguelito,VIP,2023-01-15
+C00416,Rafael Castillo,M,38.0,Colón,VIP,2020-02-19
+C00417,Laura Rodríguez,F,,Colón,Regular,2021-03-23
+C00418,Patricia Cedeño,M,63.0,Colón,Regular,2022-10-08
+C00419,Carlos Jiménez,M,67.0,Panamá,Regular,2022-06-07
+C00420,Ana Quintero,M,68.0,David,Frecuente,2023-07-02
+C00421,Ana Martínez,M,,David,Nuevo,2021-01-30
+C00422,Gabriela Herrera,M,63.0,David,Nuevo,2023-03-29
+C00423,Fernando Núñez,M,41.0,Panamá,Regular,2023-10-20
+C00424,Valentina Bethancourt,F,27.0,Panamá,Nuevo,2021-12-09
+C00425,Gabriela Jiménez,M,50.0,Panamá,Regular,2021-04-14
+C00426,Ricardo Martínez,F,29.0,Panamá,Regular,2022-10-11
+C00427,Diego Vargas,M,42.0,Panamá,Frecuente,2022-11-23
+C00428,Camila Martínez,M,52.0,Panamá,Frecuente,2020-06-20
+C00429,Carlos Núñez,M,67.0,David,Regular,2022-10-29
+C00430,Jorge Cedeño,M,33.0,Panamá,Frecuente,2020-10-08
+C00431,Miguel Núñez,F,31.0,La Chorrera,Nuevo,2022-11-05
+C00432,María Herrera,M,56.0,San Miguelito,Regular,2024-08-29
+C00433,Daniela Herrera,M,18.0,Santiago,Nuevo,2022-09-08
+C00434,Eduardo Bethancourt,F,47.0,San Miguelito,Frecuente,2023-10-23
+C00435,Luis Quintero,F,56.0,San Miguelito,Frecuente,2021-07-19
+C00436,Patricia Bethancourt,F,46.0,Colón,Frecuente,2024-08-12
+C00437,Sofía Morales,M,37.0,Chitré,Frecuente,2024-01-24
+C00438,Patricia Reyes,F,61.0,San Miguelito,VIP,2024-08-01
+C00439,Ricardo Morales,M,37.0,San Miguelito,Nuevo,2023-09-16
+C00440,Juan Jiménez,F,54.0,Colón,VIP,2023-04-01
+C00441,Eduardo Reyes,M,42.0,David,Regular,2022-08-17
+C00442,Rosa Cedeño,F,19.0,Panamá,Regular,2024-08-22
+C00443,José Morales,M,45.0,San Miguelito,Regular,2024-03-29
+C00444,Daniela Bethancourt,F,20.0,San Miguelito,Regular,2022-01-31
+C00445,Rafael Reyes,M,66.0,Chitré,Nuevo,2020-06-05
+C00446,Diego Martínez,M,49.0,San Miguelito,Nuevo,2020-01-07
+C00447,Gabriela González,M,37.0,San Miguelito,Nuevo,2021-03-02
+C00448,Luis Morales,M,43.0,Arraiján,Regular,2020-04-24
+C00449,Ana Quintero,F,50.0,San Miguelito,Frecuente,2021-01-21
+C00450,Ana Quintero,F,31.0,Panamá,Regular,2020-07-19
+C00451,María Martínez,F,32.0,Panamá,Regular,2024-11-27
+C00452,Valentina Martínez,F,39.0,Panamá,Regular,2020-06-23
+C00453,Carlos Bethancourt,M,31.0,Panamá,Regular,2023-02-19
+C00454,Paola Núñez,M,57.0,Panamá,Nuevo,2021-10-04
+C00455,Miguel Reyes,M,23.0,Santiago,Frecuente,2020-11-14
+C00456,Andrés Pérez,M,60.0,David,Nuevo,2023-07-05
+C00457,Miguel Reyes,M,36.0,Panamá,Frecuente,2024-11-08
+C00458,Miguel Bethancourt,M,47.0,San Miguelito,Frecuente,2023-12-15
+C00459,Patricia González,F,26.0,Panamá,Regular,2024-11-16
+C00460,Camila Pérez,F,38.0,Chitré,Frecuente,2022-12-14
+C00461,Rosa Herrera,M,57.0,Panamá,Nuevo,2023-05-15
+C00462,Rosa Pérez,M,32.0,Colón,Frecuente,2020-09-24
+C00463,Valentina Sánchez,F,24.0,Panamá,Frecuente,2024-04-06
+C00464,Jorge Sánchez,F,45.0,Colón,Frecuente,2023-09-28
+C00465,Ricardo Castillo,M,26.0,Panamá,Regular,2021-04-09
+C00466,Rafael Herrera,F,34.0,Santiago,Frecuente,2021-10-10
+C00467,María González,F,41.0,Panamá,VIP,2023-01-21
+C00468,Miguel González,M,47.0,Chitré,Regular,2020-01-24
+C00469,Laura Ortega,M,51.0,San Miguelito,Frecuente,2024-02-03
+C00470,Sofía Cedeño,F,53.0,Santiago,Frecuente,2021-05-27
+C00471,Luis Jiménez,M,61.0,La Chorrera,Regular,2020-05-16
+C00472,Fernando Cedeño,F,21.0,Arraiján,VIP,2021-08-27
+C00473,Eduardo Castillo,M,36.0,Panamá,Regular,2024-03-06
+C00474,Carmen Castillo,F,18.0,Panamá,Regular,2021-05-16
+C00475,Carlos Reyes,M,18.0,Panamá,Nuevo,2022-09-12
+C00476,Camila Jiménez,F,29.0,Panamá,Nuevo,2024-01-23
+C00477,Gabriela Martínez,F,49.0,Colón,Frecuente,2020-03-02
+C00478,Rosa Quintero,M,,Arraiján,Regular,2023-10-20
+C00479,Andrés Núñez,F,58.0,Arraiján,Regular,2021-06-11
+C00480,Ricardo Núñez,F,51.0,San Miguelito,Nuevo,2023-06-24
+C00481,Isabella Rodríguez,F,58.0,Colón,Regular,2020-12-09
+C00482,Paola Quintero,M,26.0,La Chorrera,Frecuente,2020-09-10
+C00483,Laura Castillo,M,61.0,Chitré,Frecuente,2023-12-11
+C00484,Carlos Quintero,M,64.0,Panamá,Nuevo,2024-01-15
+C00485,Sofía Herrera,F,22.0,San Miguelito,Regular,2024-11-27
+C00486,Andrés Cedeño,F,42.0,La Chorrera,Regular,2023-05-22
+C00487,Rafael Núñez,F,61.0,Panamá,Regular,2022-05-01
+C00488,Ricardo Herrera,M,42.0,Panamá,Regular,2020-12-21
+C00489,Juan Reyes,M,61.0,Arraiján,Regular,2021-06-23
+C00490,Gabriela Sánchez,M,66.0,Arraiján,Regular,2023-03-30
+C00491,Rosa Reyes,M,42.0,Chitré,Regular,2021-09-24
+C00492,Eduardo Ortega,F,21.0,Santiago,Regular,2022-06-02
+C00493,Eduardo Herrera,M,,Panamá,Regular,2020-11-03
+C00494,Rafael Herrera,F,29.0,Panamá,Frecuente,2022-03-13
+C00495,María Reyes,F,,San Miguelito,Frecuente,2021-03-10
+C00496,Pedro Rodríguez,F,48.0,San Miguelito,Regular,2020-07-23
+C00497,Eduardo González,F,42.0,San Miguelito,Frecuente,2020-08-29
+C00498,Camila Bethancourt,F,28.0,Colón,Frecuente,2022-08-04
+C00499,Laura Jiménez,F,33.0,Panamá,Nuevo,2021-10-31
+C00500,Camila Ortega,F,53.0,David,Regular,2020-07-01
+C00501,Rosa Vargas,M,19.0,Panamá,Nuevo,2022-07-28
+C00502,Camila Núñez,F,29.0,Panamá,Frecuente,2020-10-27
+C00503,Isabella Martínez,F,64.0,Panamá,Nuevo,2020-01-29
+C00504,Andrés Sánchez,M,23.0,Panamá,Regular,2020-08-30
+C00505,Andrés González,M,39.0,La Chorrera,Nuevo,2022-03-30
+C00506,Laura Quintero,F,28.0,Panamá,Regular,2024-10-09
+C00507,José Ortega,F,23.0,Panamá,VIP,2021-03-17
+C00508,Daniela Martínez,M,39.0,Santiago,Regular,2021-06-04
+C00509,Carlos Herrera,F,45.0,San Miguelito,Frecuente,2021-03-19
+C00510,Miguel Cedeño,F,27.0,Panamá,VIP,2021-10-10
+C00511,Carmen Vargas,M,22.0,Panamá,Frecuente,2023-08-03
+C00512,Luis Ortega,F,25.0,Panamá,Nuevo,2021-08-11
+C00513,Fernando Núñez,M,51.0,David,Frecuente,2023-04-16
+C00514,Carmen Núñez,M,62.0,Panamá,Nuevo,2024-06-29
+C00515,Gabriela Herrera,M,27.0,Panamá,Regular,2024-09-24
+C00516,Daniela Morales,F,34.0,Panamá,Frecuente,2022-10-25
+C00517,Paola Sánchez,F,35.0,Colón,Regular,2023-07-27
+C00518,Ricardo Pérez,F,36.0,Panamá,Regular,2024-08-06
+C00519,Luis Jiménez,F,30.0,La Chorrera,Regular,2023-12-08
+C00520,Isabella Reyes,M,20.0,Panamá,Frecuente,2021-07-01
+C00521,Paola Ortega,F,45.0,Colón,Frecuente,2020-08-29
+C00522,Carlos Reyes,M,36.0,Panamá,Regular,2020-07-28
+C00523,María Núñez,M,35.0,Panamá,Frecuente,2024-05-30
+C00524,Patricia Sánchez,M,31.0,Panamá,Nuevo,2022-10-13
+C00525,Ricardo Ortega,F,66.0,Santiago,Nuevo,2021-06-25
+C00526,Isabella Núñez,F,49.0,Chitré,Regular,2021-09-23
+C00527,Eduardo Reyes,M,39.0,Panamá,VIP,2021-05-29
+C00528,Andrés Ortega,M,28.0,Panamá,Nuevo,2024-01-05
+C00529,Ana Jiménez,M,59.0,Chitré,Nuevo,2023-01-23
+C00530,Gabriela Rodríguez,M,64.0,San Miguelito,Nuevo,2024-05-25
+C00531,Camila Morales,M,19.0,Panamá,Frecuente,2021-07-05
+C00532,Camila Jiménez,F,66.0,Panamá,Nuevo,2022-05-13
+C00533,Andrés Pérez,M,54.0,David,Regular,2020-08-10
+C00534,Andrés Quintero,F,23.0,David,VIP,2024-11-09
+C00535,Rafael Herrera,M,57.0,Colón,Nuevo,2022-07-24
+C00536,Andrés Cedeño,M,23.0,Arraiján,Regular,2022-10-07
+C00537,Ana Martínez,F,20.0,San Miguelito,Regular,2022-01-25
+C00538,José González,F,23.0,Panamá,Frecuente,2021-05-09
+C00539,Laura Bethancourt,F,41.0,San Miguelito,Regular,2024-09-28
+C00540,Ana Sánchez,M,50.0,Panamá,Regular,2022-06-12
+C00541,Rosa Martínez,F,39.0,Panamá,Nuevo,2023-05-17
+C00542,Diego Quintero,F,24.0,Panamá,Frecuente,2020-03-09
+C00543,Sofía Cedeño,F,28.0,Panamá,Frecuente,2021-05-19
+C00544,Eduardo Martínez,F,62.0,David,Nuevo,2024-01-08
+C00545,Valentina Sánchez,F,68.0,Panamá,Regular,2020-06-09
+C00546,Gabriela Cedeño,F,57.0,Panamá,Frecuente,2020-07-04
+C00547,Pedro González,F,23.0,Colón,Nuevo,2024-01-19
+C00548,Rafael Ortega,F,60.0,Colón,Nuevo,2021-07-18
+C00549,Juan Quintero,F,53.0,Santiago,Regular,2021-05-15
+C00550,Ricardo Jiménez,F,45.0,La Chorrera,Regular,2022-10-29
+C00551,Sofía Sánchez,F,25.0,David,Nuevo,2020-12-22
+C00552,Isabella Ortega,M,69.0,Panamá,Regular,2020-03-19
+C00553,Patricia Ortega,F,41.0,San Miguelito,Nuevo,2020-01-09
+C00554,José Reyes,F,20.0,Colón,Regular,2020-05-24
+C00555,Pedro Vargas,F,28.0,Panamá,Frecuente,2020-10-16
+C00556,Ana Quintero,F,38.0,Panamá,Regular,2023-06-25
+C00557,Carlos Vargas,F,21.0,Panamá,Nuevo,2021-06-28
+C00558,Andrés Rodríguez,F,34.0,San Miguelito,Frecuente,2020-05-11
+C00559,José Morales,M,42.0,Panamá,Nuevo,2020-01-27
+C00560,Rosa Martínez,F,67.0,Panamá,Frecuente,2022-05-21
+C00561,Paola Vargas,F,22.0,La Chorrera,Regular,2024-03-14
+C00562,Carlos Vargas,F,47.0,Chitré,Frecuente,2021-09-10
+C00563,Eduardo Vargas,F,65.0,Panamá,Nuevo,2020-04-26
+C00564,Rosa Morales,F,59.0,Chitré,Nuevo,2021-02-20
+C00565,Jorge Martínez,M,66.0,Panamá,Regular,2022-07-01
+C00566,Paola Rodríguez,M,26.0,Chitré,Nuevo,2020-12-10
+C00567,Pedro Martínez,F,59.0,Arraiján,Nuevo,2024-11-22
+C00568,Luis Núñez,F,68.0,Panamá,Frecuente,2023-10-26
+C00569,Paola Castillo,F,34.0,Santiago,Frecuente,2021-09-21
+C00570,Ana Rodríguez,F,43.0,Arraiján,Nuevo,2024-10-04
+C00571,Luis Rodríguez,M,45.0,Chitré,Frecuente,2021-08-16
+C00572,Sofía Jiménez,F,43.0,Arraiján,Frecuente,2020-09-13
+C00573,Eduardo Morales,F,33.0,San Miguelito,Frecuente,2024-09-10
+C00574,María Castillo,M,68.0,Panamá,Regular,2024-10-19
+C00575,Pedro González,F,67.0,La Chorrera,Regular,2021-07-25
+C00576,Luis Cedeño,F,37.0,Colón,Regular,2022-12-22
+C00577,Fernando Sánchez,M,59.0,Colón,Regular,2020-11-12
+C00578,Daniela Pérez,F,38.0,Panamá,Frecuente,2023-03-18
+C00579,Gabriela Quintero,F,59.0,Colón,Nuevo,2023-06-14
+C00580,Jorge Ortega,F,48.0,Panamá,Regular,2023-07-21
+C00581,Fernando Sánchez,M,42.0,David,Nuevo,2022-11-05
+C00582,Ricardo Jiménez,F,24.0,Panamá,VIP,2023-07-10
+C00583,Camila González,F,52.0,David,Regular,2022-10-11
+C00584,Daniela Herrera,F,34.0,La Chorrera,Regular,2024-02-06
+C00585,Ricardo Rodríguez,F,29.0,San Miguelito,Frecuente,2020-11-24
+C00586,José Bethancourt,M,28.0,San Miguelito,VIP,2022-06-02
+C00587,Diego Cedeño,F,69.0,Panamá,Nuevo,2022-01-30
+C00588,Isabella Sánchez,M,23.0,Arraiján,Frecuente,2022-09-01
+C00589,Gabriela Quintero,M,59.0,David,Frecuente,2020-09-16
+C00590,Carlos Pérez,M,63.0,Panamá,Nuevo,2021-08-14
+C00591,Miguel Martínez,F,19.0,Panamá,Frecuente,2024-10-09
+C00592,Carlos Martínez,M,48.0,Panamá,Regular,2020-07-11
+C00593,Pedro Morales,M,48.0,San Miguelito,Regular,2023-03-06
+C00594,Diego Herrera,F,36.0,Chitré,Regular,2023-04-29
+C00595,Ricardo Cedeño,M,52.0,David,Nuevo,2022-05-16
+C00596,Ana Sánchez,M,39.0,Panamá,Nuevo,2020-03-02
+C00597,Andrés Vargas,F,40.0,La Chorrera,Nuevo,2020-03-03
+C00598,Valentina Quintero,M,40.0,Panamá,Nuevo,2021-05-18
+C00599,Rosa Cedeño,F,59.0,La Chorrera,Regular,2020-07-06
+C00600,Miguel Quintero,M,50.0,Panamá,Regular,2020-06-21
+C00601,Diego Cedeño,M,37.0,Colón,Nuevo,2020-10-19
+C00602,Daniela Sánchez,F,66.0,Chitré,Regular,2020-12-14
+C00603,Miguel Cedeño,M,59.0,Panamá,Regular,2024-03-11
+C00604,Miguel Núñez,F,66.0,David,Regular,2023-03-12
+C00605,Sofía Martínez,M,55.0,Arraiján,VIP,2020-02-25
+C00606,Isabella Bethancourt,M,38.0,Panamá,Regular,2023-02-22
+C00607,Carlos Pérez,F,58.0,Panamá,Frecuente,2020-09-06
+C00608,Carlos Pérez,F,35.0,David,Nuevo,2022-02-08
+C00609,Valentina Sánchez,F,32.0,Panamá,Frecuente,2020-03-10
+C00610,Daniela Ortega,F,41.0,Panamá,VIP,2020-06-13
+C00611,Paola Martínez,F,68.0,San Miguelito,Frecuente,2020-08-30
+C00612,Patricia González,F,,Santiago,Regular,2022-03-02
+C00613,Eduardo Morales,F,37.0,Panamá,Regular,2022-04-26
+C00614,Isabella Sánchez,F,42.0,Panamá,Regular,2021-10-06
+C00615,Valentina Ortega,M,33.0,La Chorrera,Regular,2023-02-07
+C00616,Isabella Cedeño,M,52.0,San Miguelito,Frecuente,2023-08-09
+C00617,Daniela González,M,36.0,La Chorrera,VIP,2023-08-24
+C00618,Laura Herrera,F,46.0,Panamá,Regular,2022-11-23
+C00619,Sofía Sánchez,M,37.0,Arraiján,Nuevo,2022-09-23
+C00620,Eduardo Vargas,M,34.0,David,Regular,2022-06-17
+C00621,Luis Bethancourt,F,68.0,Panamá,Nuevo,2021-03-10
+C00622,Rosa Sánchez,F,35.0,La Chorrera,Nuevo,2022-06-08
+C00623,Sofía Ortega,M,21.0,San Miguelito,Regular,2020-01-19
+C00624,Ana Núñez,F,37.0,Panamá,Frecuente,2024-10-31
+C00625,Eduardo Jiménez,F,45.0,Panamá,Nuevo,2021-11-07
+C00626,Paola Cedeño,M,22.0,David,Nuevo,2023-10-13
+C00627,Patricia Rodríguez,F,33.0,Panamá,Nuevo,2024-10-13
+C00628,Camila Núñez,F,26.0,Panamá,Frecuente,2022-06-26
+C00629,María Castillo,M,44.0,Panamá,Regular,2024-04-23
+C00630,Pedro Herrera,M,55.0,Panamá,Nuevo,2022-05-25
+C00631,Miguel Ortega,F,68.0,Panamá,Nuevo,2020-08-29
+C00632,María Castillo,M,38.0,San Miguelito,Regular,2020-02-18
+C00633,Luis Reyes,M,62.0,Panamá,Nuevo,2020-09-04
+C00634,Carlos Martínez,F,29.0,Panamá,Regular,2024-09-17
+C00635,Daniela Rodríguez,M,58.0,Colón,Regular,2022-05-18
+C00636,Carlos Vargas,F,47.0,Panamá,VIP,2021-08-06
+C00637,Diego Cedeño,F,57.0,David,Nuevo,2022-03-25
+C00638,Ricardo Morales,M,57.0,Panamá,Regular,2021-04-12
+C00639,Carmen Ortega,F,45.0,Panamá,Nuevo,2024-05-09
+C00640,Laura Morales,M,31.0,Panamá,VIP,2024-12-30
+C00641,Jorge Pérez,M,45.0,San Miguelito,VIP,2020-06-04
+C00642,José Martínez,F,60.0,Panamá,Frecuente,2023-08-06
+C00643,Carmen González,M,68.0,La Chorrera,Regular,2021-09-05
+C00644,Isabella Pérez,F,66.0,Panamá,Nuevo,2020-03-27
+C00645,Pedro Quintero,M,27.0,San Miguelito,Frecuente,2024-08-11
+C00646,Isabella Cedeño,F,49.0,Colón,Frecuente,2020-04-23
+C00647,Gabriela Quintero,M,23.0,Panamá,Nuevo,2021-01-11
+C00648,Valentina Núñez,M,52.0,San Miguelito,Regular,2020-02-16
+C00649,Juan Sánchez,F,69.0,Panamá,Regular,2022-05-11
+C00650,Sofía Cedeño,M,20.0,Panamá,Frecuente,2022-12-31
+C00651,Ana Herrera,M,52.0,Panamá,Regular,2021-08-08
+C00652,Isabella Bethancourt,M,67.0,Santiago,Regular,2020-05-10
+C00653,Fernando Herrera,M,62.0,Chitré,Regular,2020-07-31
+C00654,José Jiménez,M,38.0,Panamá,Nuevo,2024-09-01
+C00655,Diego González,F,23.0,Colón,Regular,2024-01-12
+C00656,María Vargas,F,66.0,Santiago,Nuevo,2024-09-07
+C00657,Laura Vargas,F,65.0,Panamá,Frecuente,2022-08-27
+C00658,Jorge Martínez,M,48.0,Santiago,Regular,2022-09-24
+C00659,Jorge Núñez,F,68.0,Colón,Regular,2023-12-07
+C00660,Laura Morales,F,18.0,Chitré,Nuevo,2023-01-31
+C00661,Ana Rodríguez,F,50.0,Arraiján,Nuevo,2022-03-08
+C00662,Gabriela Cedeño,M,20.0,Panamá,Regular,2021-06-17
+C00663,Carmen Martínez,F,66.0,Panamá,Nuevo,2022-06-06
+C00664,Diego Jiménez,M,53.0,San Miguelito,Nuevo,2020-04-26
+C00665,Fernando Ortega,F,65.0,Panamá,Frecuente,2020-12-17
+C00666,Carlos Reyes,M,47.0,Panamá,Regular,2023-09-09
+C00667,Daniela González,F,22.0,Arraiján,Regular,2024-05-04
+C00668,Valentina Rodríguez,F,19.0,Panamá,Regular,2020-07-04
+C00669,Ricardo Pérez,M,35.0,San Miguelito,Frecuente,2020-06-26
+C00670,Miguel Cedeño,M,56.0,La Chorrera,Regular,2020-06-05
+C00671,Eduardo Reyes,F,25.0,Panamá,Frecuente,2023-12-17
+C00672,Rafael Cedeño,F,62.0,San Miguelito,VIP,2021-07-22
+C00673,Laura Sánchez,M,30.0,Arraiján,Regular,2021-08-19
+C00674,Diego Rodríguez,M,43.0,San Miguelito,Regular,2020-01-23
+C00675,Miguel Castillo,F,28.0,Panamá,Frecuente,2024-11-11
+C00676,Paola Quintero,F,42.0,Panamá,Regular,2022-03-03
+C00677,Rafael Ortega,M,41.0,Chitré,Regular,2023-12-27
+C00678,Carlos Cedeño,M,18.0,Panamá,Regular,2023-07-16
+C00679,Ana Jiménez,M,47.0,San Miguelito,Regular,2020-09-16
+C00680,Valentina Reyes,M,58.0,Panamá,Nuevo,2024-01-04
+C00681,Fernando Pérez,F,66.0,Panamá,Regular,2022-10-02
+C00682,Diego Herrera,M,35.0,Chitré,Nuevo,2023-01-09
+C00683,Daniela Morales,M,63.0,San Miguelito,Regular,2020-12-31
+C00684,Rosa Morales,M,63.0,Arraiján,Regular,2024-03-27
+C00685,Jorge Castillo,F,69.0,Panamá,VIP,2024-08-29
+C00686,Carlos Sánchez,F,37.0,San Miguelito,Nuevo,2022-01-12
+C00687,Fernando Vargas,M,62.0,La Chorrera,Regular,2020-06-17
+C00688,Jorge Ortega,F,47.0,Panamá,Regular,2024-03-30
+C00689,Sofía Martínez,M,21.0,Panamá,Nuevo,2024-06-09
+C00690,Rosa Sánchez,F,32.0,La Chorrera,Nuevo,2022-07-14
+C00691,Luis Núñez,M,,Panamá,Nuevo,2022-11-24
+C00692,Juan Castillo,M,26.0,San Miguelito,Nuevo,2021-02-11
+C00693,Camila Martínez,F,40.0,Arraiján,Nuevo,2020-05-03
+C00694,Jorge Pérez,F,58.0,Panamá,Regular,2024-09-20
+C00695,Carmen Bethancourt,M,25.0,Panamá,Regular,2022-06-01
+C00696,Ricardo Quintero,M,43.0,Panamá,Nuevo,2021-05-17
+C00697,Isabella Morales,F,29.0,Panamá,Nuevo,2023-06-20
+C00698,Andrés Morales,M,45.0,Panamá,Nuevo,2020-02-17
+C00699,Luis Quintero,M,30.0,David,Regular,2020-05-26
+C00700,Carlos Bethancourt,F,68.0,Panamá,Regular,2021-03-19
+C00701,Ricardo Herrera,F,21.0,David,Regular,2022-04-03
+C00702,Paola Núñez,F,68.0,Panamá,Nuevo,2021-10-31
+C00703,Eduardo González,F,59.0,Panamá,Nuevo,2020-12-08
+C00704,Sofía Pérez,F,62.0,Panamá,VIP,2021-10-03
+C00705,Laura Quintero,F,62.0,David,Nuevo,2021-09-02
+C00706,Ricardo González,M,27.0,San Miguelito,Nuevo,2022-08-16
+C00707,José Ortega,F,66.0,Panamá,Nuevo,2022-10-25
+C00708,Laura Pérez,M,48.0,La Chorrera,VIP,2024-06-01
+C00709,Andrés Pérez,F,68.0,Colón,Regular,2024-01-13
+C00710,Camila Reyes,F,63.0,Panamá,Regular,2021-06-18
+C00711,Ricardo González,M,48.0,Chitré,VIP,2024-07-07
+C00712,Ricardo Vargas,M,37.0,Panamá,Nuevo,2022-08-09
+C00713,Miguel Bethancourt,F,24.0,Panamá,VIP,2020-12-08
+C00714,Fernando Martínez,F,23.0,San Miguelito,Nuevo,2021-09-13
+C00715,José Quintero,F,38.0,Panamá,Regular,2023-09-17
+C00716,Ana Morales,F,60.0,Panamá,Regular,2024-02-10
+C00717,Rafael Pérez,F,44.0,David,Regular,2021-11-14
+C00718,Fernando Castillo,F,43.0,Panamá,VIP,2020-10-14
+C00719,José Jiménez,F,30.0,Santiago,Nuevo,2020-12-16
+C00720,Rafael Quintero,F,47.0,Chitré,VIP,2020-07-08
+C00721,Ricardo Castillo,M,51.0,Colón,Regular,2023-06-30
+C00722,Sofía Ortega,M,69.0,David,Regular,2022-07-07
+C00723,Laura Reyes,F,55.0,David,VIP,2022-04-04
+C00724,Valentina Morales,F,49.0,Arraiján,Nuevo,2023-05-12
+C00725,Isabella González,F,65.0,Panamá,VIP,2024-02-22
+C00726,Paola Morales,F,40.0,Panamá,Regular,2023-12-24
+C00727,Carlos Morales,M,66.0,San Miguelito,Frecuente,2020-09-07
+C00728,Ana Reyes,M,37.0,San Miguelito,Nuevo,2022-12-13
+C00729,Laura Núñez,M,24.0,Panamá,Regular,2024-05-31
+C00730,Daniela Martínez,M,39.0,Colón,Regular,2023-11-14
+C00731,Miguel Pérez,M,24.0,Panamá,Regular,2021-08-24
+C00732,Eduardo Martínez,M,24.0,Chitré,Nuevo,2021-12-18
+C00733,Sofía Herrera,F,63.0,Panamá,Nuevo,2024-06-14
+C00734,Andrés Reyes,F,59.0,Panamá,Frecuente,2020-03-01
+C00735,Luis Pérez,F,29.0,Panamá,Nuevo,2022-08-17
+C00736,Laura Reyes,M,61.0,Panamá,Frecuente,2020-07-31
+C00737,Andrés Morales,F,21.0,Panamá,VIP,2024-06-22
+C00738,Luis Pérez,M,32.0,Panamá,Nuevo,2020-03-11
+C00739,Andrés Cedeño,M,54.0,Panamá,Nuevo,2020-02-12
+C00740,Fernando Ortega,F,33.0,Panamá,Regular,2021-08-23
+C00741,María Ortega,F,55.0,Panamá,Nuevo,2020-12-31
+C00742,Laura Castillo,F,63.0,Panamá,Regular,2022-06-24
+C00743,Juan Morales,F,21.0,Panamá,Regular,2021-07-01
+C00744,Jorge Bethancourt,M,19.0,Panamá,Regular,2021-10-12
+C00745,Juan Jiménez,M,66.0,Panamá,Regular,2022-10-29
+C00746,Luis Martínez,M,45.0,Panamá,Regular,2022-10-21
+C00747,Carlos Herrera,F,44.0,Panamá,Regular,2024-09-04
+C00748,Paola Sánchez,F,42.0,Santiago,Nuevo,2022-05-28
+C00749,Fernando González,F,40.0,Arraiján,Regular,2022-10-27
+C00750,Isabella Morales,M,53.0,Chitré,Frecuente,2023-05-23
+C00751,Jorge Martínez,M,48.0,San Miguelito,Regular,2020-11-14
+C00752,Camila Reyes,F,,San Miguelito,Regular,2023-05-03
+C00753,Luis Castillo,M,50.0,Panamá,Regular,2024-04-23
+C00754,Carmen Castillo,F,52.0,Santiago,Nuevo,2021-08-04
+C00755,Daniela Quintero,M,23.0,Santiago,Nuevo,2020-11-21
+C00756,José Cedeño,F,37.0,La Chorrera,Nuevo,2021-09-24
+C00757,Sofía Jiménez,F,59.0,Chitré,VIP,2021-05-17
+C00758,Ricardo Herrera,M,50.0,Panamá,Nuevo,2022-12-05
+C00759,Jorge Quintero,F,25.0,Santiago,Frecuente,2024-04-27
+C00760,Rosa Jiménez,F,20.0,Santiago,Nuevo,2022-12-25
+C00761,Laura Bethancourt,F,48.0,Panamá,Nuevo,2020-08-17
+C00762,Juan Ortega,F,42.0,Chitré,Regular,2021-07-28
+C00763,Isabella Quintero,M,67.0,Panamá,Regular,2023-06-13
+C00764,Ricardo Herrera,M,45.0,Arraiján,Frecuente,2021-08-26
+C00765,Jorge Reyes,M,66.0,Santiago,VIP,2022-12-07
+C00766,Fernando Cedeño,F,29.0,Panamá,Frecuente,2023-06-22
+C00767,Carmen Vargas,F,41.0,David,Nuevo,2021-08-24
+C00768,Paola Martínez,F,25.0,Panamá,Frecuente,2023-03-28
+C00769,Pedro González,F,47.0,Santiago,Nuevo,2021-12-28
+C00770,Andrés Bethancourt,F,27.0,Santiago,Frecuente,2020-09-03
+C00771,Sofía Sánchez,M,43.0,Colón,Regular,2021-11-10
+C00772,Rafael Sánchez,M,,La Chorrera,Regular,2022-03-16
+C00773,Laura Pérez,M,27.0,Panamá,Nuevo,2020-01-05
+C00774,Jorge Castillo,F,23.0,Panamá,Nuevo,2024-06-18
+C00775,Pedro Quintero,F,44.0,Panamá,Nuevo,2022-08-22
+C00776,Fernando Martínez,F,67.0,Panamá,Frecuente,2020-03-07
+C00777,Valentina Pérez,F,28.0,Panamá,Frecuente,2024-05-04
+C00778,Rosa Quintero,F,39.0,Panamá,VIP,2024-04-11
+C00779,Sofía Rodríguez,F,29.0,Panamá,Nuevo,2020-01-23
+C00780,Valentina González,F,60.0,Panamá,Regular,2020-10-25
+C00781,Diego Ortega,M,39.0,La Chorrera,Nuevo,2021-10-26
+C00782,Rosa Reyes,F,68.0,Panamá,Regular,2022-07-15
+C00783,Carlos Ortega,M,,Chitré,Regular,2023-08-18
+C00784,Rosa Rodríguez,F,22.0,Panamá,Nuevo,2022-02-14
+C00785,Miguel Sánchez,M,48.0,Panamá,Regular,2023-01-22
+C00786,Rafael Morales,F,51.0,San Miguelito,Nuevo,2020-01-19
+C00787,Paola Martínez,F,69.0,Panamá,Regular,2023-04-18
+C00788,Luis González,F,63.0,Panamá,Regular,2024-07-30
+C00789,Laura Bethancourt,F,63.0,San Miguelito,Nuevo,2022-08-19
+C00790,Rafael Martínez,M,50.0,Panamá,VIP,2022-04-11
+C00791,Jorge Bethancourt,F,36.0,Panamá,Regular,2021-06-26
+C00792,Ricardo Rodríguez,M,40.0,San Miguelito,Frecuente,2024-10-09
+C00793,Carlos Rodríguez,F,24.0,Panamá,Regular,2020-03-01
+C00794,Pedro Vargas,F,40.0,La Chorrera,Frecuente,2021-06-07
+C00795,Luis Cedeño,F,36.0,Panamá,Frecuente,2020-09-10
+C00796,Ana Herrera,F,19.0,Arraiján,Frecuente,2024-05-01
+C00797,Rosa Herrera,M,28.0,Santiago,Regular,2022-05-31
+C00798,Ana González,M,45.0,Arraiján,Nuevo,2024-08-12
+C00799,Rosa Cedeño,M,37.0,La Chorrera,Nuevo,2023-04-30
+C00800,Andrés Quintero,F,69.0,Panamá,Regular,2022-10-14

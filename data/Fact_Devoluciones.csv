@@ -1,0 +1,811 @@
+DevolucionID,VentaID,FechaDevolucion,Motivo,CantidadDevuelta
+D00001,V000877,2023-08-02,Cambio de opinión,1
+D00002,V005665,2024-06-01,Cambio de opinión,1
+D00003,V002980,2023-03-12,No cumplió expectativas,1
+D00004,V005569,2023-10-01,Producto dañado en envío,2
+D00005,V013281,2023-07-22,Cambio de opinión,1
+D00006,V013526,2023-12-26,Talla incorrecta,1
+D00007,V002159,2023-05-14,Producto defectuoso,1
+D00008,V017912,2024-03-13,Talla incorrecta,1
+D00009,V004228,2024-03-08,Producto defectuoso,1
+D00010,V011982,2024-03-15,Producto dañado en envío,1
+D00011,V014177,2023-08-20,No cumplió expectativas,1
+D00012,V004567,2024-01-03,Producto dañado en envío,1
+D00013,V002546,2024-03-23,Talla incorrecta,1
+D00014,V004860,2024-02-07,Producto dañado en envío,1
+D00015,V001361,2023-12-15,No cumplió expectativas,1
+D00016,V004072,2023-03-11,Cambio de opinión,1
+D00017,V000619,2023-03-30,No cumplió expectativas,2
+D00018,V009267,2024-06-06,Producto defectuoso,3
+D00019,V012231,2023-07-12,Cambio de opinión,1
+D00020,V000228,2023-04-01,No cumplió expectativas,1
+D00021,V010931,2023-01-23,No cumplió expectativas,1
+D00022,V010612,2024-01-09,Cambio de opinión,1
+D00023,V007078,2024-12-26,Cambio de opinión,1
+D00024,V013623,2023-02-09,Talla incorrecta,1
+D00025,V005025,2023-08-03,Producto defectuoso,1
+D00026,V001148,2024-09-11,Producto defectuoso,1
+D00027,V015904,2023-03-04,Producto defectuoso,1
+D00028,V003553,2023-04-21,Producto dañado en envío,1
+D00029,V001333,2023-12-28,No cumplió expectativas,3
+D00030,V010356,2024-11-14,Producto defectuoso,2
+D00031,V013353,2023-03-21,Producto dañado en envío,1
+D00032,V009419,2024-04-11,Producto defectuoso,1
+D00033,V014644,2023-06-12,Producto dañado en envío,1
+D00034,V013012,2024-12-09,Producto defectuoso,2
+D00035,V009532,2023-12-15,Talla incorrecta,1
+D00036,V016828,2023-06-06,Producto dañado en envío,1
+D00037,V004109,2023-01-25,Cambio de opinión,1
+D00038,V009977,2024-12-27,Cambio de opinión,1
+D00039,V001297,2024-01-21,Talla incorrecta,2
+D00040,V008540,2024-07-20,Talla incorrecta,1
+D00041,V001893,2023-11-01,No cumplió expectativas,1
+D00042,V010985,2024-01-19,Talla incorrecta,2
+D00043,V015713,2023-12-04,Producto defectuoso,1
+D00044,V004236,2024-06-17,Cambio de opinión,1
+D00045,V004731,2024-01-14,Talla incorrecta,1
+D00046,V001867,2024-11-25,Talla incorrecta,2
+D00047,V004204,2024-10-09,Producto dañado en envío,1
+D00048,V013211,2023-03-14,No cumplió expectativas,1
+D00049,V006159,2024-12-06,Cambio de opinión,2
+D00050,V002073,2024-03-07,Cambio de opinión,1
+D00051,V000206,2024-02-19,Talla incorrecta,1
+D00052,V016212,2024-02-07,Producto defectuoso,2
+D00053,V002796,2024-06-24,Talla incorrecta,3
+D00054,V008121,2024-08-07,Producto dañado en envío,1
+D00055,V005470,2024-11-22,Producto defectuoso,1
+D00056,V000154,2023-09-23,Producto defectuoso,2
+D00057,V005399,2024-03-29,Talla incorrecta,1
+D00058,V012533,2024-01-20,Producto defectuoso,3
+D00059,V011030,2024-01-02,Cambio de opinión,1
+D00060,V008766,2023-05-01,Producto dañado en envío,2
+D00061,V013303,2023-01-29,Producto defectuoso,1
+D00062,V003932,2023-06-01,No cumplió expectativas,2
+D00063,V002373,2024-09-17,Producto defectuoso,2
+D00064,V007027,2023-12-02,Producto defectuoso,1
+D00065,V014248,2024-02-07,No cumplió expectativas,1
+D00066,V012225,2023-12-01,Producto defectuoso,1
+D00067,V003051,2024-03-22,No cumplió expectativas,1
+D00068,V012068,2025-01-11,Cambio de opinión,1
+D00069,V002499,2024-11-21,Producto defectuoso,1
+D00070,V014608,2023-12-05,No cumplió expectativas,1
+D00071,V009531,2023-11-07,Producto dañado en envío,2
+D00072,V006406,2024-07-29,Cambio de opinión,1
+D00073,V000023,2024-04-19,Cambio de opinión,1
+D00074,V014958,2024-10-28,Producto defectuoso,2
+D00075,V010704,2024-08-31,Cambio de opinión,2
+D00076,V009475,2023-10-13,Producto dañado en envío,2
+D00077,V004809,2024-03-17,No cumplió expectativas,3
+D00078,V002974,2023-12-04,Cambio de opinión,1
+D00079,V013885,2023-02-22,Cambio de opinión,1
+D00080,V009919,2023-10-12,Cambio de opinión,1
+D00081,V006247,2024-12-29,No cumplió expectativas,1
+D00082,V009904,2023-08-11,Producto dañado en envío,1
+D00083,V011804,2024-02-16,Talla incorrecta,2
+D00084,V014890,2023-09-19,No cumplió expectativas,2
+D00085,V009924,2023-03-14,Cambio de opinión,1
+D00086,V014891,2023-12-26,Producto dañado en envío,2
+D00087,V016660,2024-05-30,Producto dañado en envío,2
+D00088,V015888,2023-02-18,Talla incorrecta,1
+D00089,V017251,2023-09-08,No cumplió expectativas,2
+D00090,V005724,2023-12-02,Producto dañado en envío,1
+D00091,V015708,2023-03-27,Producto dañado en envío,1
+D00092,V005847,2023-12-13,No cumplió expectativas,1
+D00093,V009347,2023-08-25,Talla incorrecta,1
+D00094,V000005,2024-01-26,Talla incorrecta,1
+D00095,V006041,2024-02-10,Talla incorrecta,3
+D00096,V013692,2024-06-26,Cambio de opinión,1
+D00097,V016716,2023-11-26,Producto dañado en envío,2
+D00098,V009500,2024-03-04,Producto dañado en envío,1
+D00099,V009118,2023-12-04,Cambio de opinión,1
+D00100,V013477,2023-01-22,No cumplió expectativas,1
+D00101,V010859,2023-12-14,No cumplió expectativas,2
+D00102,V017592,2023-02-25,No cumplió expectativas,1
+D00103,V005167,2023-07-09,Producto defectuoso,1
+D00104,V002977,2023-03-25,Talla incorrecta,1
+D00105,V015573,2023-12-20,No cumplió expectativas,2
+D00106,V010852,2023-11-20,Producto defectuoso,1
+D00107,V012010,2023-02-27,Talla incorrecta,2
+D00108,V015286,2024-09-06,Producto defectuoso,1
+D00109,V011533,2024-01-28,Cambio de opinión,1
+D00110,V004179,2024-03-10,Producto defectuoso,1
+D00111,V008704,2023-02-21,Talla incorrecta,1
+D00112,V004180,2023-05-24,Producto defectuoso,1
+D00113,V005095,2024-05-02,Producto dañado en envío,2
+D00114,V008401,2023-06-29,Producto dañado en envío,2
+D00115,V011269,2024-05-08,Producto dañado en envío,2
+D00116,V013301,2023-10-15,Cambio de opinión,1
+D00117,V012284,2023-07-11,Cambio de opinión,1
+D00118,V010849,2024-04-17,Producto defectuoso,1
+D00119,V002783,2023-12-19,No cumplió expectativas,1
+D00120,V003248,2023-01-19,Cambio de opinión,2
+D00121,V006495,2023-10-13,Cambio de opinión,1
+D00122,V005770,2023-10-02,Producto defectuoso,2
+D00123,V011992,2023-01-18,Cambio de opinión,1
+D00124,V010399,2023-01-26,Producto dañado en envío,1
+D00125,V004598,2023-01-24,Producto dañado en envío,2
+D00126,V016587,2023-10-19,No cumplió expectativas,1
+D00127,V013153,2023-04-15,Talla incorrecta,2
+D00128,V015331,2024-12-09,Talla incorrecta,1
+D00129,V016045,2023-06-30,Talla incorrecta,1
+D00130,V016261,2023-03-04,No cumplió expectativas,1
+D00131,V017241,2023-06-09,Cambio de opinión,1
+D00132,V003146,2023-03-04,Producto dañado en envío,1
+D00133,V013518,2024-12-09,Producto dañado en envío,3
+D00134,V003661,2024-08-01,Producto defectuoso,1
+D00135,V000912,2023-03-29,Producto defectuoso,1
+D00136,V016367,2023-07-14,No cumplió expectativas,2
+D00137,V016036,2023-06-09,Producto dañado en envío,1
+D00138,V015497,2024-08-02,No cumplió expectativas,1
+D00139,V004332,2024-05-30,Producto dañado en envío,2
+D00140,V005158,2024-09-19,Producto dañado en envío,1
+D00141,V010402,2023-05-13,Cambio de opinión,3
+D00142,V006952,2023-01-27,Cambio de opinión,1
+D00143,V012588,2023-06-29,Cambio de opinión,1
+D00144,V004820,2023-07-04,Cambio de opinión,1
+D00145,V011178,2023-07-30,Cambio de opinión,1
+D00146,V012663,2024-10-15,Talla incorrecta,1
+D00147,V004212,2023-05-24,Cambio de opinión,1
+D00148,V007351,2024-05-04,Producto defectuoso,1
+D00149,V016847,2023-12-14,Producto defectuoso,1
+D00150,V008937,2023-03-16,Producto defectuoso,1
+D00151,V009008,2024-04-21,Producto dañado en envío,2
+D00152,V009703,2024-06-23,Cambio de opinión,1
+D00153,V009406,2023-11-06,No cumplió expectativas,2
+D00154,V013633,2023-06-05,Producto dañado en envío,1
+D00155,V010563,2024-01-29,Talla incorrecta,3
+D00156,V001013,2023-05-03,Producto dañado en envío,2
+D00157,V011764,2025-01-17,No cumplió expectativas,1
+D00158,V003564,2024-02-25,Talla incorrecta,2
+D00159,V003273,2024-02-23,Talla incorrecta,1
+D00160,V011203,2024-12-22,Producto dañado en envío,2
+D00161,V003843,2023-06-02,No cumplió expectativas,1
+D00162,V009514,2024-06-05,Producto defectuoso,1
+D00163,V008783,2024-12-26,Producto dañado en envío,1
+D00164,V002106,2023-06-13,Producto dañado en envío,1
+D00165,V006143,2024-03-06,No cumplió expectativas,1
+D00166,V006716,2023-11-11,Talla incorrecta,2
+D00167,V015108,2023-04-18,Producto defectuoso,1
+D00168,V004767,2024-04-16,No cumplió expectativas,2
+D00169,V002337,2024-06-26,No cumplió expectativas,1
+D00170,V007774,2023-09-30,No cumplió expectativas,1
+D00171,V002228,2024-03-21,Producto defectuoso,2
+D00172,V015071,2024-09-11,Producto dañado en envío,1
+D00173,V017604,2023-09-06,Producto defectuoso,1
+D00174,V014319,2024-01-25,No cumplió expectativas,1
+D00175,V012145,2023-12-20,Talla incorrecta,1
+D00176,V014928,2024-10-03,No cumplió expectativas,2
+D00177,V017755,2023-04-28,Producto dañado en envío,2
+D00178,V002267,2024-07-01,Producto dañado en envío,1
+D00179,V010602,2024-03-26,Talla incorrecta,2
+D00180,V005484,2023-03-08,Talla incorrecta,3
+D00181,V016682,2024-11-25,No cumplió expectativas,2
+D00182,V015405,2024-01-18,Cambio de opinión,1
+D00183,V001378,2023-06-06,Talla incorrecta,1
+D00184,V005618,2023-08-17,Cambio de opinión,1
+D00185,V001271,2023-03-21,Producto defectuoso,1
+D00186,V005396,2024-11-06,Cambio de opinión,1
+D00187,V003456,2024-12-10,Producto defectuoso,1
+D00188,V012842,2023-03-21,No cumplió expectativas,1
+D00189,V013616,2023-03-08,Producto dañado en envío,1
+D00190,V011409,2024-11-09,Producto defectuoso,1
+D00191,V015494,2023-02-27,Cambio de opinión,1
+D00192,V005378,2023-01-21,No cumplió expectativas,2
+D00193,V007031,2024-09-22,No cumplió expectativas,2
+D00194,V005191,2025-01-05,Producto dañado en envío,1
+D00195,V005687,2023-03-27,Producto defectuoso,1
+D00196,V000346,2023-06-16,Producto defectuoso,1
+D00197,V016797,2023-12-15,Producto defectuoso,1
+D00198,V010122,2024-12-29,Producto dañado en envío,1
+D00199,V000614,2024-04-22,Producto defectuoso,2
+D00200,V006902,2023-11-30,Talla incorrecta,1
+D00201,V004281,2023-07-09,Producto dañado en envío,3
+D00202,V010213,2024-06-02,Producto dañado en envío,1
+D00203,V012423,2023-04-23,No cumplió expectativas,2
+D00204,V005245,2024-11-02,Producto defectuoso,2
+D00205,V002698,2024-03-03,Producto defectuoso,1
+D00206,V014774,2023-08-16,No cumplió expectativas,1
+D00207,V010575,2023-08-14,Producto dañado en envío,1
+D00208,V004761,2023-08-20,Producto defectuoso,2
+D00209,V017853,2024-09-02,Cambio de opinión,1
+D00210,V000232,2024-02-18,Producto defectuoso,1
+D00211,V000645,2023-05-14,Producto dañado en envío,1
+D00212,V013935,2023-01-28,No cumplió expectativas,1
+D00213,V005192,2024-01-24,Producto defectuoso,1
+D00214,V001434,2024-08-15,Producto defectuoso,1
+D00215,V017864,2023-05-31,Talla incorrecta,1
+D00216,V015806,2023-09-07,Producto defectuoso,2
+D00217,V008222,2023-05-24,Producto dañado en envío,1
+D00218,V009334,2024-12-01,Producto defectuoso,2
+D00219,V015023,2024-09-20,No cumplió expectativas,1
+D00220,V010290,2025-01-13,Talla incorrecta,1
+D00221,V014936,2023-09-26,Cambio de opinión,1
+D00222,V007288,2023-01-26,Producto dañado en envío,1
+D00223,V006396,2023-03-18,Producto defectuoso,1
+D00224,V005342,2024-06-15,Cambio de opinión,1
+D00225,V009307,2024-12-29,Producto dañado en envío,1
+D00226,V000273,2024-11-16,Producto defectuoso,1
+D00227,V011006,2023-09-26,Producto dañado en envío,3
+D00228,V002363,2023-05-04,Cambio de opinión,1
+D00229,V008617,2023-07-11,Cambio de opinión,1
+D00230,V014809,2024-09-30,Cambio de opinión,1
+D00231,V003014,2024-06-05,Cambio de opinión,2
+D00232,V010756,2023-11-19,No cumplió expectativas,2
+D00233,V012052,2023-03-28,No cumplió expectativas,1
+D00234,V001429,2024-12-19,Cambio de opinión,1
+D00235,V009074,2023-03-29,Talla incorrecta,1
+D00236,V016093,2024-12-02,Cambio de opinión,1
+D00237,V002466,2024-04-26,Talla incorrecta,1
+D00238,V004078,2023-05-06,Producto dañado en envío,2
+D00239,V014096,2024-07-03,Talla incorrecta,1
+D00240,V006845,2024-09-17,Cambio de opinión,2
+D00241,V016052,2024-02-13,Talla incorrecta,1
+D00242,V011495,2024-02-15,No cumplió expectativas,1
+D00243,V007687,2024-09-04,No cumplió expectativas,1
+D00244,V006559,2024-10-23,Cambio de opinión,1
+D00245,V011795,2023-09-20,Producto dañado en envío,1
+D00246,V017928,2024-08-03,Cambio de opinión,1
+D00247,V008473,2024-09-11,Producto defectuoso,2
+D00248,V013039,2024-08-03,No cumplió expectativas,1
+D00249,V012883,2024-12-17,No cumplió expectativas,1
+D00250,V001118,2024-12-13,Cambio de opinión,1
+D00251,V001956,2024-09-10,Talla incorrecta,1
+D00252,V010856,2024-01-25,Producto defectuoso,2
+D00253,V003096,2024-09-01,No cumplió expectativas,1
+D00254,V012812,2024-10-09,No cumplió expectativas,1
+D00255,V005904,2023-07-21,Cambio de opinión,1
+D00256,V001252,2024-03-17,No cumplió expectativas,1
+D00257,V011497,2024-08-25,No cumplió expectativas,2
+D00258,V012823,2023-06-17,No cumplió expectativas,1
+D00259,V003490,2024-01-10,Producto defectuoso,3
+D00260,V005995,2024-12-01,No cumplió expectativas,2
+D00261,V009466,2023-01-17,Talla incorrecta,1
+D00262,V014672,2024-07-08,Producto defectuoso,2
+D00263,V013630,2023-12-26,Producto defectuoso,1
+D00264,V000919,2024-09-24,Producto dañado en envío,1
+D00265,V017695,2024-11-28,Cambio de opinión,2
+D00266,V001962,2024-05-23,Talla incorrecta,1
+D00267,V017332,2024-01-24,Cambio de opinión,1
+D00268,V006322,2023-04-14,Producto dañado en envío,1
+D00269,V012099,2024-11-26,Cambio de opinión,1
+D00270,V015737,2024-01-19,No cumplió expectativas,3
+D00271,V007760,2023-07-23,Talla incorrecta,1
+D00272,V015719,2024-11-05,No cumplió expectativas,3
+D00273,V003742,2023-02-22,Producto dañado en envío,1
+D00274,V014853,2024-09-28,Producto dañado en envío,1
+D00275,V011016,2024-04-05,Talla incorrecta,2
+D00276,V007339,2024-12-31,Producto dañado en envío,1
+D00277,V017539,2024-12-12,Producto dañado en envío,1
+D00278,V014516,2024-05-04,Talla incorrecta,1
+D00279,V007639,2023-03-24,Talla incorrecta,2
+D00280,V015514,2024-12-17,Producto dañado en envío,1
+D00281,V013081,2024-04-23,Talla incorrecta,1
+D00282,V004929,2024-10-08,Producto dañado en envío,2
+D00283,V013309,2024-03-13,No cumplió expectativas,1
+D00284,V005947,2024-01-18,Cambio de opinión,1
+D00285,V001456,2024-04-08,Talla incorrecta,1
+D00286,V002542,2023-01-18,No cumplió expectativas,1
+D00287,V015219,2023-07-21,Producto dañado en envío,1
+D00288,V002015,2024-10-14,Talla incorrecta,3
+D00289,V008696,2024-08-09,Talla incorrecta,1
+D00290,V002864,2024-11-03,No cumplió expectativas,2
+D00291,V007466,2024-02-04,Producto dañado en envío,1
+D00292,V011869,2024-06-08,Producto dañado en envío,1
+D00293,V003583,2023-05-11,Producto dañado en envío,1
+D00294,V012794,2023-08-14,Talla incorrecta,1
+D00295,V013901,2024-02-23,Cambio de opinión,1
+D00296,V005511,2024-07-28,Producto dañado en envío,1
+D00297,V001579,2023-03-10,No cumplió expectativas,1
+D00298,V017265,2024-12-22,No cumplió expectativas,3
+D00299,V006097,2023-08-15,Producto dañado en envío,1
+D00300,V016307,2023-02-10,Cambio de opinión,1
+D00301,V007931,2024-03-30,No cumplió expectativas,1
+D00302,V001164,2023-02-14,Producto dañado en envío,1
+D00303,V010617,2023-06-16,Cambio de opinión,1
+D00304,V013611,2023-12-25,No cumplió expectativas,1
+D00305,V009822,2024-05-19,Cambio de opinión,1
+D00306,V003224,2023-06-16,Talla incorrecta,2
+D00307,V010753,2023-07-21,Talla incorrecta,2
+D00308,V001410,2024-01-01,Cambio de opinión,1
+D00309,V008392,2024-02-17,Producto defectuoso,2
+D00310,V010235,2024-12-05,Producto defectuoso,1
+D00311,V007947,2024-12-29,Producto defectuoso,1
+D00312,V013598,2024-07-07,Talla incorrecta,2
+D00313,V009752,2023-07-30,No cumplió expectativas,2
+D00314,V008837,2024-08-11,Producto defectuoso,1
+D00315,V002013,2023-11-26,Talla incorrecta,2
+D00316,V012689,2023-06-16,Producto defectuoso,1
+D00317,V013803,2023-09-08,Producto dañado en envío,1
+D00318,V009217,2023-03-23,Cambio de opinión,1
+D00319,V008926,2023-09-11,Producto defectuoso,1
+D00320,V017930,2024-06-26,Producto defectuoso,1
+D00321,V008972,2023-05-01,Producto dañado en envío,1
+D00322,V016160,2023-03-19,No cumplió expectativas,1
+D00323,V012915,2023-09-19,Cambio de opinión,1
+D00324,V003472,2023-12-04,Producto dañado en envío,1
+D00325,V009646,2023-04-12,Producto dañado en envío,2
+D00326,V005972,2024-09-14,No cumplió expectativas,1
+D00327,V010558,2024-03-16,Talla incorrecta,1
+D00328,V006001,2024-10-28,No cumplió expectativas,1
+D00329,V015178,2024-09-25,Producto dañado en envío,1
+D00330,V015170,2024-01-13,Cambio de opinión,1
+D00331,V016213,2024-01-21,No cumplió expectativas,1
+D00332,V009378,2023-12-21,Talla incorrecta,3
+D00333,V006271,2024-12-03,Talla incorrecta,2
+D00334,V005608,2024-12-05,Producto defectuoso,2
+D00335,V003797,2023-03-01,No cumplió expectativas,1
+D00336,V002941,2024-12-13,Cambio de opinión,1
+D00337,V017979,2024-02-26,No cumplió expectativas,1
+D00338,V007715,2023-02-10,No cumplió expectativas,1
+D00339,V011961,2024-12-29,Producto defectuoso,2
+D00340,V003783,2023-02-12,Talla incorrecta,1
+D00341,V012990,2024-05-08,Cambio de opinión,1
+D00342,V004475,2023-08-01,Talla incorrecta,1
+D00343,V008120,2023-11-15,Producto defectuoso,1
+D00344,V015656,2023-11-19,No cumplió expectativas,1
+D00345,V001292,2024-12-14,No cumplió expectativas,1
+D00346,V004759,2024-10-30,Talla incorrecta,1
+D00347,V007006,2023-04-19,No cumplió expectativas,2
+D00348,V001938,2024-04-28,No cumplió expectativas,1
+D00349,V014354,2023-05-29,Producto defectuoso,1
+D00350,V015652,2024-11-04,Cambio de opinión,1
+D00351,V012709,2024-09-02,Talla incorrecta,3
+D00352,V012046,2024-08-19,Producto defectuoso,1
+D00353,V015624,2023-02-16,Cambio de opinión,2
+D00354,V015947,2023-12-11,Producto dañado en envío,1
+D00355,V005001,2024-06-13,Producto defectuoso,1
+D00356,V005338,2023-01-15,Producto defectuoso,1
+D00357,V015725,2023-04-22,Producto defectuoso,1
+D00358,V002321,2024-01-30,No cumplió expectativas,1
+D00359,V004111,2023-04-04,Producto dañado en envío,1
+D00360,V001645,2023-05-22,Producto defectuoso,2
+D00361,V006961,2024-05-06,Cambio de opinión,2
+D00362,V016520,2024-12-02,Talla incorrecta,1
+D00363,V014024,2024-09-12,Producto dañado en envío,1
+D00364,V013343,2024-04-09,Cambio de opinión,1
+D00365,V006483,2023-06-23,No cumplió expectativas,1
+D00366,V016799,2023-01-07,Producto dañado en envío,2
+D00367,V004884,2024-05-10,Producto defectuoso,1
+D00368,V003532,2023-06-26,Producto defectuoso,1
+D00369,V011208,2024-01-01,Cambio de opinión,1
+D00370,V009367,2023-02-07,Talla incorrecta,1
+D00371,V017984,2023-05-29,Producto defectuoso,3
+D00372,V014080,2024-03-18,No cumplió expectativas,1
+D00373,V004287,2023-12-13,Producto defectuoso,1
+D00374,V011640,2023-11-19,Producto dañado en envío,1
+D00375,V009090,2024-05-15,Talla incorrecta,2
+D00376,V000421,2023-12-08,Cambio de opinión,3
+D00377,V005327,2024-04-12,No cumplió expectativas,1
+D00378,V017728,2024-06-20,No cumplió expectativas,1
+D00379,V007192,2024-10-20,Producto defectuoso,1
+D00380,V010572,2024-06-17,Producto dañado en envío,1
+D00381,V015401,2023-02-19,Talla incorrecta,1
+D00382,V000249,2023-12-07,Producto defectuoso,1
+D00383,V016737,2023-08-24,No cumplió expectativas,1
+D00384,V012342,2024-05-10,No cumplió expectativas,1
+D00385,V015453,2023-09-13,No cumplió expectativas,1
+D00386,V015556,2024-10-20,No cumplió expectativas,1
+D00387,V001605,2023-03-07,No cumplió expectativas,1
+D00388,V007040,2023-12-03,Talla incorrecta,2
+D00389,V002582,2023-10-04,Producto dañado en envío,1
+D00390,V016392,2024-12-15,No cumplió expectativas,1
+D00391,V000576,2023-04-11,Producto dañado en envío,3
+D00392,V016186,2024-11-16,No cumplió expectativas,1
+D00393,V012625,2024-01-07,Producto dañado en envío,1
+D00394,V004168,2024-02-15,Cambio de opinión,1
+D00395,V004994,2024-07-20,Cambio de opinión,1
+D00396,V014786,2023-12-16,Producto dañado en envío,1
+D00397,V004798,2024-09-16,Talla incorrecta,2
+D00398,V010090,2024-03-04,Producto defectuoso,1
+D00399,V017315,2024-04-17,No cumplió expectativas,1
+D00400,V017394,2023-12-02,Talla incorrecta,1
+D00401,V002081,2023-02-15,Cambio de opinión,2
+D00402,V003878,2024-06-16,Talla incorrecta,1
+D00403,V012840,2024-06-11,Talla incorrecta,2
+D00404,V005462,2023-08-01,No cumplió expectativas,1
+D00405,V002124,2024-03-14,No cumplió expectativas,2
+D00406,V011182,2024-11-14,Cambio de opinión,1
+D00407,V005323,2024-12-15,No cumplió expectativas,2
+D00408,V011192,2024-03-24,Producto dañado en envío,1
+D00409,V001807,2024-10-18,Cambio de opinión,1
+D00410,V013155,2023-10-29,Producto defectuoso,1
+D00411,V015074,2023-10-14,Producto defectuoso,1
+D00412,V013945,2024-01-19,Cambio de opinión,1
+D00413,V002812,2024-11-07,Producto dañado en envío,1
+D00414,V011897,2023-11-04,Talla incorrecta,1
+D00415,V015443,2023-04-27,Talla incorrecta,1
+D00416,V007502,2024-04-25,Talla incorrecta,1
+D00417,V009271,2024-03-29,No cumplió expectativas,1
+D00418,V015098,2024-04-17,No cumplió expectativas,2
+D00419,V002519,2023-06-25,Producto defectuoso,1
+D00420,V004366,2024-12-23,No cumplió expectativas,1
+D00421,V009511,2024-09-26,No cumplió expectativas,1
+D00422,V016216,2024-02-20,Cambio de opinión,1
+D00423,V007668,2023-12-11,No cumplió expectativas,3
+D00424,V000184,2023-07-07,No cumplió expectativas,1
+D00425,V010186,2023-02-19,Cambio de opinión,1
+D00426,V009188,2023-02-19,Talla incorrecta,1
+D00427,V017187,2025-01-09,No cumplió expectativas,1
+D00428,V005504,2024-12-17,Talla incorrecta,1
+D00429,V006296,2023-11-19,No cumplió expectativas,2
+D00430,V012157,2024-12-14,No cumplió expectativas,1
+D00431,V006797,2024-12-28,Cambio de opinión,1
+D00432,V017281,2024-01-08,Cambio de opinión,2
+D00433,V006062,2023-05-14,No cumplió expectativas,1
+D00434,V017390,2024-03-06,No cumplió expectativas,2
+D00435,V009808,2023-06-15,Cambio de opinión,1
+D00436,V017006,2023-10-13,Cambio de opinión,1
+D00437,V014847,2024-11-19,Cambio de opinión,1
+D00438,V008641,2024-12-05,No cumplió expectativas,1
+D00439,V000994,2024-12-06,No cumplió expectativas,1
+D00440,V002919,2023-11-23,Cambio de opinión,1
+D00441,V014424,2023-02-09,Cambio de opinión,1
+D00442,V014320,2024-03-18,Producto dañado en envío,1
+D00443,V003313,2024-10-06,Talla incorrecta,1
+D00444,V013506,2023-06-16,Talla incorrecta,2
+D00445,V008105,2023-11-19,Producto dañado en envío,2
+D00446,V016106,2023-05-29,Producto defectuoso,2
+D00447,V014998,2023-10-16,Talla incorrecta,1
+D00448,V016190,2023-09-24,Producto dañado en envío,1
+D00449,V008041,2023-03-28,Producto defectuoso,1
+D00450,V016626,2023-07-29,Producto defectuoso,2
+D00451,V013591,2025-01-06,No cumplió expectativas,1
+D00452,V010897,2023-01-14,No cumplió expectativas,1
+D00453,V013837,2023-06-26,Producto defectuoso,2
+D00454,V001994,2023-12-31,Producto defectuoso,1
+D00455,V017557,2023-12-29,Cambio de opinión,2
+D00456,V011572,2024-03-27,Producto dañado en envío,1
+D00457,V016276,2023-02-26,Cambio de opinión,1
+D00458,V007900,2024-01-08,Talla incorrecta,1
+D00459,V006683,2023-07-01,Producto dañado en envío,1
+D00460,V001566,2023-05-08,Producto dañado en envío,2
+D00461,V003837,2023-02-03,Talla incorrecta,1
+D00462,V013900,2023-05-23,No cumplió expectativas,1
+D00463,V011104,2024-04-10,Talla incorrecta,2
+D00464,V011597,2024-05-14,No cumplió expectativas,1
+D00465,V006776,2023-02-19,Producto defectuoso,1
+D00466,V014073,2024-01-08,Cambio de opinión,1
+D00467,V000943,2024-06-07,Talla incorrecta,1
+D00468,V014777,2023-12-27,Producto dañado en envío,2
+D00469,V008237,2023-08-01,Producto defectuoso,1
+D00470,V014666,2024-06-20,Producto dañado en envío,1
+D00471,V000704,2023-12-23,Producto dañado en envío,1
+D00472,V002988,2023-07-27,Producto dañado en envío,1
+D00473,V012573,2024-12-28,No cumplió expectativas,1
+D00474,V001161,2024-12-12,Cambio de opinión,1
+D00475,V005482,2024-08-01,Talla incorrecta,1
+D00476,V009322,2023-02-03,No cumplió expectativas,1
+D00477,V002371,2023-06-24,No cumplió expectativas,1
+D00478,V006204,2023-12-29,Talla incorrecta,1
+D00479,V009939,2024-12-17,Cambio de opinión,2
+D00480,V013713,2023-08-03,Cambio de opinión,1
+D00481,V007290,2024-12-14,Cambio de opinión,2
+D00482,V002870,2024-12-06,Talla incorrecta,2
+D00483,V005570,2023-02-08,Talla incorrecta,1
+D00484,V006647,2024-12-22,No cumplió expectativas,1
+D00485,V004566,2023-03-28,Cambio de opinión,1
+D00486,V005907,2024-03-18,No cumplió expectativas,2
+D00487,V005015,2024-04-05,Producto dañado en envío,1
+D00488,V011112,2024-12-08,Producto dañado en envío,1
+D00489,V017487,2023-09-26,Producto dañado en envío,1
+D00490,V008536,2023-01-27,No cumplió expectativas,2
+D00491,V003149,2024-08-13,Cambio de opinión,1
+D00492,V002578,2024-02-18,Cambio de opinión,1
+D00493,V006803,2024-12-12,Producto defectuoso,2
+D00494,V003831,2023-02-27,Producto dañado en envío,1
+D00495,V017248,2024-12-07,Talla incorrecta,2
+D00496,V014711,2023-09-27,No cumplió expectativas,1
+D00497,V008943,2023-08-17,Cambio de opinión,2
+D00498,V005305,2024-05-06,Producto defectuoso,1
+D00499,V004414,2024-04-07,Producto defectuoso,1
+D00500,V012973,2024-10-28,Producto defectuoso,1
+D00501,V013677,2024-12-28,Producto dañado en envío,2
+D00502,V003302,2023-12-27,No cumplió expectativas,1
+D00503,V016331,2025-01-04,No cumplió expectativas,1
+D00504,V014601,2023-05-21,Producto dañado en envío,1
+D00505,V006184,2023-03-20,Cambio de opinión,2
+D00506,V012746,2023-12-20,Producto defectuoso,3
+D00507,V012318,2023-05-12,Cambio de opinión,2
+D00508,V011077,2023-08-23,Producto dañado en envío,1
+D00509,V001619,2024-02-20,Producto defectuoso,2
+D00510,V003691,2023-12-30,Cambio de opinión,1
+D00511,V003792,2023-07-22,No cumplió expectativas,1
+D00512,V005417,2023-05-19,Talla incorrecta,1
+D00513,V013416,2023-05-07,Producto defectuoso,1
+D00514,V000860,2024-08-03,Producto defectuoso,1
+D00515,V008390,2024-06-14,Producto defectuoso,1
+D00516,V006927,2024-11-07,Talla incorrecta,3
+D00517,V014537,2024-11-14,No cumplió expectativas,2
+D00518,V014690,2023-05-07,Talla incorrecta,2
+D00519,V006250,2024-12-24,No cumplió expectativas,2
+D00520,V001155,2024-01-24,Cambio de opinión,1
+D00521,V003987,2024-12-17,Talla incorrecta,2
+D00522,V010390,2023-02-14,No cumplió expectativas,2
+D00523,V007293,2023-05-23,Talla incorrecta,1
+D00524,V001149,2024-06-24,Producto defectuoso,1
+D00525,V007843,2024-06-05,Producto defectuoso,1
+D00526,V009176,2023-10-17,Producto defectuoso,1
+D00527,V006114,2023-10-27,Producto dañado en envío,2
+D00528,V016712,2023-02-27,Producto defectuoso,1
+D00529,V000308,2024-11-20,Producto dañado en envío,1
+D00530,V012913,2023-12-03,No cumplió expectativas,2
+D00531,V001406,2024-12-20,Talla incorrecta,1
+D00532,V004536,2024-08-28,Producto defectuoso,1
+D00533,V002040,2023-03-21,Producto dañado en envío,2
+D00534,V004397,2024-06-09,Producto defectuoso,1
+D00535,V001950,2023-05-10,Cambio de opinión,1
+D00536,V015396,2023-12-10,Producto dañado en envío,1
+D00537,V015682,2024-10-28,Producto defectuoso,1
+D00538,V007488,2023-07-20,No cumplió expectativas,3
+D00539,V014304,2023-05-02,Talla incorrecta,1
+D00540,V002218,2023-05-26,No cumplió expectativas,1
+D00541,V009857,2023-03-06,Talla incorrecta,1
+D00542,V014194,2023-10-03,Cambio de opinión,3
+D00543,V014070,2023-04-30,Cambio de opinión,2
+D00544,V005913,2023-08-23,Talla incorrecta,1
+D00545,V014816,2024-04-23,No cumplió expectativas,2
+D00546,V004399,2023-07-06,Cambio de opinión,1
+D00547,V015259,2023-04-22,Cambio de opinión,1
+D00548,V002286,2024-12-07,Talla incorrecta,1
+D00549,V016308,2023-12-27,Producto defectuoso,1
+D00550,V006578,2024-04-22,Cambio de opinión,3
+D00551,V002601,2024-07-20,Producto defectuoso,1
+D00552,V013911,2024-12-09,Cambio de opinión,2
+D00553,V002769,2024-03-01,Cambio de opinión,2
+D00554,V004433,2023-12-30,Producto dañado en envío,2
+D00555,V003774,2023-01-18,Cambio de opinión,2
+D00556,V011522,2023-02-14,No cumplió expectativas,3
+D00557,V001055,2024-12-03,Talla incorrecta,1
+D00558,V017743,2024-02-19,Producto dañado en envío,1
+D00559,V017180,2023-12-09,Producto dañado en envío,2
+D00560,V009913,2023-03-30,Talla incorrecta,1
+D00561,V003265,2023-10-07,Cambio de opinión,2
+D00562,V010938,2024-09-14,No cumplió expectativas,2
+D00563,V017072,2023-02-11,Producto defectuoso,1
+D00564,V007830,2024-09-25,No cumplió expectativas,1
+D00565,V012749,2023-04-13,Cambio de opinión,2
+D00566,V008944,2023-12-09,Producto dañado en envío,1
+D00567,V013975,2025-01-03,Talla incorrecta,1
+D00568,V002575,2023-12-21,Cambio de opinión,2
+D00569,V007771,2023-11-30,Producto defectuoso,1
+D00570,V013213,2024-12-20,Producto defectuoso,1
+D00571,V012566,2024-08-30,Producto dañado en envío,2
+D00572,V003000,2023-04-23,Producto dañado en envío,1
+D00573,V015319,2024-06-29,Producto defectuoso,1
+D00574,V015186,2023-09-02,No cumplió expectativas,1
+D00575,V002795,2024-11-15,Talla incorrecta,1
+D00576,V017763,2024-05-03,No cumplió expectativas,2
+D00577,V000289,2023-10-17,Talla incorrecta,2
+D00578,V016859,2023-06-17,Cambio de opinión,1
+D00579,V009056,2024-05-05,Cambio de opinión,1
+D00580,V017098,2023-08-21,Producto defectuoso,2
+D00581,V016777,2024-05-09,Producto dañado en envío,1
+D00582,V008793,2023-10-16,Cambio de opinión,1
+D00583,V014947,2024-06-04,Talla incorrecta,1
+D00584,V004435,2023-12-04,Talla incorrecta,1
+D00585,V009793,2024-04-26,Cambio de opinión,1
+D00586,V007382,2023-10-16,Producto dañado en envío,2
+D00587,V013091,2023-01-30,Talla incorrecta,1
+D00588,V015362,2024-01-15,Cambio de opinión,1
+D00589,V009933,2023-02-18,Producto dañado en envío,2
+D00590,V015676,2024-03-05,Producto defectuoso,2
+D00591,V007540,2023-07-31,Producto dañado en envío,1
+D00592,V003944,2023-02-05,Producto dañado en envío,3
+D00593,V008761,2023-11-15,Cambio de opinión,1
+D00594,V007787,2024-02-17,Producto dañado en envío,1
+D00595,V005915,2024-08-16,Talla incorrecta,1
+D00596,V008452,2024-01-13,Cambio de opinión,1
+D00597,V008646,2024-02-22,Producto defectuoso,1
+D00598,V006161,2023-06-14,Producto dañado en envío,1
+D00599,V012837,2024-01-17,Talla incorrecta,3
+D00600,V011420,2023-03-15,Talla incorrecta,1
+D00601,V017780,2024-12-31,No cumplió expectativas,1
+D00602,V015079,2024-03-23,Talla incorrecta,1
+D00603,V015907,2023-03-24,Talla incorrecta,2
+D00604,V000045,2024-06-05,Producto defectuoso,1
+D00605,V008524,2023-09-30,Talla incorrecta,1
+D00606,V017682,2024-11-07,Producto dañado en envío,1
+D00607,V006568,2024-08-19,Talla incorrecta,1
+D00608,V000467,2023-01-12,Producto dañado en envío,2
+D00609,V016412,2023-09-28,Cambio de opinión,1
+D00610,V007539,2024-06-19,Cambio de opinión,2
+D00611,V014276,2024-12-23,Producto dañado en envío,1
+D00612,V008415,2024-05-27,Producto dañado en envío,2
+D00613,V012899,2024-08-24,No cumplió expectativas,1
+D00614,V002099,2023-02-16,Producto dañado en envío,1
+D00615,V008323,2023-02-15,Cambio de opinión,1
+D00616,V008370,2023-08-28,Talla incorrecta,1
+D00617,V015300,2023-03-22,Talla incorrecta,2
+D00618,V011394,2024-02-14,Talla incorrecta,2
+D00619,V001534,2024-04-12,Producto defectuoso,1
+D00620,V014322,2024-02-18,Producto defectuoso,1
+D00621,V003015,2024-01-09,Talla incorrecta,2
+D00622,V008076,2024-02-09,Producto dañado en envío,3
+D00623,V011689,2023-07-08,Producto defectuoso,1
+D00624,V006481,2023-02-13,Cambio de opinión,2
+D00625,V004547,2024-02-20,Producto defectuoso,2
+D00626,V001476,2024-06-07,Cambio de opinión,2
+D00627,V017529,2023-02-09,No cumplió expectativas,1
+D00628,V003033,2024-12-24,No cumplió expectativas,1
+D00629,V014702,2024-12-19,Producto defectuoso,1
+D00630,V008104,2023-12-23,Producto defectuoso,1
+D00631,V006827,2023-06-08,Cambio de opinión,1
+D00632,V010564,2023-01-27,Producto defectuoso,1
+D00633,V009519,2024-03-25,Cambio de opinión,2
+D00634,V004560,2023-03-29,Producto dañado en envío,1
+D00635,V012858,2024-05-21,Producto defectuoso,1
+D00636,V014724,2024-11-30,Producto dañado en envío,1
+D00637,V011493,2024-05-28,Producto dañado en envío,1
+D00638,V014860,2023-12-28,No cumplió expectativas,2
+D00639,V010717,2024-05-07,Producto defectuoso,1
+D00640,V001611,2023-05-17,No cumplió expectativas,2
+D00641,V000960,2023-03-03,Producto defectuoso,1
+D00642,V008039,2024-04-11,No cumplió expectativas,2
+D00643,V014731,2023-11-10,Producto dañado en envío,1
+D00644,V005490,2023-05-16,Talla incorrecta,1
+D00645,V006913,2024-12-11,Talla incorrecta,2
+D00646,V007659,2023-11-02,Cambio de opinión,1
+D00647,V011304,2023-11-30,No cumplió expectativas,1
+D00648,V011725,2024-08-05,Talla incorrecta,1
+D00649,V011722,2024-05-09,No cumplió expectativas,1
+D00650,V016681,2024-10-26,Talla incorrecta,1
+D00651,V017552,2023-08-08,Producto defectuoso,1
+D00652,V000655,2023-02-28,Producto defectuoso,1
+D00653,V006234,2024-02-04,Producto defectuoso,1
+D00654,V016812,2024-11-26,Producto dañado en envío,1
+D00655,V015799,2025-01-04,Talla incorrecta,1
+D00656,V013523,2023-10-02,Talla incorrecta,1
+D00657,V000221,2024-12-07,No cumplió expectativas,1
+D00658,V001917,2024-07-19,No cumplió expectativas,1
+D00659,V017245,2023-01-22,Cambio de opinión,1
+D00660,V007527,2024-09-18,No cumplió expectativas,1
+D00661,V008835,2024-05-14,Cambio de opinión,2
+D00662,V002938,2024-05-22,Producto dañado en envío,2
+D00663,V012655,2023-02-05,No cumplió expectativas,1
+D00664,V000398,2023-03-14,Producto dañado en envío,2
+D00665,V000092,2023-09-26,Producto defectuoso,1
+D00666,V010238,2023-07-31,Producto dañado en envío,1
+D00667,V000503,2025-01-03,Cambio de opinión,2
+D00668,V007566,2024-02-07,Producto dañado en envío,1
+D00669,V008781,2023-11-09,No cumplió expectativas,3
+D00670,V003670,2024-01-05,Talla incorrecta,1
+D00671,V012638,2024-01-21,No cumplió expectativas,1
+D00672,V013891,2024-03-03,Cambio de opinión,1
+D00673,V000491,2024-09-20,Cambio de opinión,2
+D00674,V010578,2023-02-13,Talla incorrecta,1
+D00675,V005874,2024-02-04,Producto dañado en envío,1
+D00676,V004745,2025-01-05,Cambio de opinión,1
+D00677,V010692,2024-12-17,Talla incorrecta,3
+D00678,V000325,2024-12-29,No cumplió expectativas,1
+D00679,V003533,2023-10-28,Cambio de opinión,1
+D00680,V000320,2024-05-03,Talla incorrecta,1
+D00681,V014691,2024-03-20,Cambio de opinión,2
+D00682,V005177,2023-06-13,Producto defectuoso,2
+D00683,V006085,2023-12-29,Talla incorrecta,1
+D00684,V005363,2023-10-11,Producto dañado en envío,1
+D00685,V012867,2024-06-29,No cumplió expectativas,1
+D00686,V002949,2023-02-02,Talla incorrecta,1
+D00687,V006035,2023-12-05,Producto dañado en envío,2
+D00688,V016355,2024-09-29,Talla incorrecta,1
+D00689,V016667,2023-12-17,Cambio de opinión,1
+D00690,V016122,2024-01-07,Cambio de opinión,1
+D00691,V017023,2024-12-31,Producto defectuoso,1
+D00692,V012615,2023-05-17,No cumplió expectativas,1
+D00693,V012223,2023-12-01,No cumplió expectativas,1
+D00694,V009218,2023-06-01,No cumplió expectativas,2
+D00695,V002197,2024-06-08,Talla incorrecta,1
+D00696,V007503,2024-01-01,Producto dañado en envío,1
+D00697,V011456,2024-07-09,Producto dañado en envío,1
+D00698,V015153,2024-01-06,No cumplió expectativas,1
+D00699,V003868,2024-07-04,No cumplió expectativas,1
+D00700,V008754,2023-11-28,Talla incorrecta,1
+D00701,V000109,2023-10-08,Producto defectuoso,2
+D00702,V003268,2023-04-09,Cambio de opinión,1
+D00703,V003192,2023-01-19,Cambio de opinión,2
+D00704,V000812,2024-02-02,Cambio de opinión,1
+D00705,V011366,2023-02-07,Producto dañado en envío,1
+D00706,V004697,2024-02-16,Talla incorrecta,1
+D00707,V010358,2024-01-03,No cumplió expectativas,1
+D00708,V009285,2024-12-30,Talla incorrecta,1
+D00709,V014105,2024-12-21,Producto defectuoso,2
+D00710,V008077,2024-08-14,Producto dañado en envío,1
+D00711,V016214,2023-04-17,Producto dañado en envío,2
+D00712,V005409,2023-07-03,Producto defectuoso,1
+D00713,V004647,2023-11-03,Talla incorrecta,1
+D00714,V005262,2023-12-06,No cumplió expectativas,1
+D00715,V007108,2024-11-12,Talla incorrecta,1
+D00716,V000371,2023-12-03,Talla incorrecta,1
+D00717,V001463,2023-04-17,Producto dañado en envío,1
+D00718,V014025,2024-02-07,Producto dañado en envío,2
+D00719,V010299,2024-09-16,Cambio de opinión,1
+D00720,V000613,2023-01-12,Cambio de opinión,1
+D00721,V005263,2023-11-16,Producto dañado en envío,1
+D00722,V016870,2024-03-17,Cambio de opinión,1
+D00723,V009835,2023-12-09,Cambio de opinión,2
+D00724,V000322,2023-01-05,Producto defectuoso,1
+D00725,V013356,2024-12-29,Cambio de opinión,1
+D00726,V003332,2024-08-16,Cambio de opinión,1
+D00727,V013206,2024-12-16,Talla incorrecta,1
+D00728,V016861,2024-03-23,Producto dañado en envío,1
+D00729,V016025,2024-08-10,Producto defectuoso,2
+D00730,V002940,2023-09-14,Producto dañado en envío,1
+D00731,V014076,2023-04-15,Producto defectuoso,2
+D00732,V000343,2023-12-18,Producto defectuoso,2
+D00733,V012807,2023-11-19,Talla incorrecta,1
+D00734,V000737,2023-12-23,Talla incorrecta,1
+D00735,V014972,2024-11-06,Producto defectuoso,1
+D00736,V016501,2023-12-23,Cambio de opinión,1
+D00737,V013684,2024-04-06,Producto dañado en envío,3
+D00738,V000814,2024-03-12,Cambio de opinión,3
+D00739,V010233,2024-05-20,No cumplió expectativas,1
+D00740,V005265,2024-08-17,Cambio de opinión,2
+D00741,V006810,2024-01-16,No cumplió expectativas,2
+D00742,V006223,2024-12-10,Producto dañado en envío,1
+D00743,V000712,2024-01-15,Talla incorrecta,1
+D00744,V004428,2024-04-10,Producto defectuoso,1
+D00745,V005257,2023-04-29,Cambio de opinión,1
+D00746,V011219,2023-04-27,Talla incorrecta,1
+D00747,V008368,2024-03-20,Producto defectuoso,1
+D00748,V014283,2024-05-01,Cambio de opinión,2
+D00749,V010221,2024-12-10,Producto defectuoso,1
+D00750,V014678,2024-11-26,No cumplió expectativas,1
+D00751,V003746,2024-12-19,Producto dañado en envío,1
+D00752,V002365,2025-01-01,Cambio de opinión,1
+D00753,V011488,2023-07-14,Producto defectuoso,2
+D00754,V001248,2023-11-04,No cumplió expectativas,1
+D00755,V002125,2023-05-25,Talla incorrecta,1
+D00756,V005671,2023-08-28,Talla incorrecta,1
+D00757,V015696,2023-12-12,Producto defectuoso,1
+D00758,V008095,2023-01-22,No cumplió expectativas,2
+D00759,V014962,2024-07-29,Producto defectuoso,2
+D00760,V004282,2024-02-27,Cambio de opinión,1
+D00761,V007025,2023-04-18,Cambio de opinión,1
+D00762,V009422,2024-12-10,Producto dañado en envío,1
+D00763,V004910,2024-12-08,Producto dañado en envío,2
+D00764,V013074,2024-02-04,Cambio de opinión,1
+D00765,V000007,2023-02-27,Cambio de opinión,1
+D00766,V007524,2024-09-15,Producto defectuoso,1
+D00767,V007460,2024-08-28,No cumplió expectativas,1
+D00768,V007840,2024-10-09,Producto dañado en envío,2
+D00769,V014918,2023-12-22,Talla incorrecta,1
+D00770,V004085,2023-04-30,Producto dañado en envío,1
+D00771,V009537,2023-01-24,Producto defectuoso,1
+D00772,V000707,2023-08-19,Talla incorrecta,1
+D00773,V003040,2024-03-06,Cambio de opinión,1
+D00774,V017022,2023-12-10,Producto dañado en envío,1
+D00775,V008674,2024-12-08,Cambio de opinión,1
+D00776,V014779,2023-12-15,No cumplió expectativas,1
+D00777,V006060,2024-11-27,Producto dañado en envío,2
+D00778,V009407,2023-06-14,Producto dañado en envío,2
+D00779,V005852,2023-04-16,No cumplió expectativas,1
+D00780,V004811,2023-02-05,Producto defectuoso,1
+D00781,V009713,2024-12-23,Talla incorrecta,1
+D00782,V010282,2023-06-01,No cumplió expectativas,1
+D00783,V011705,2024-06-19,Talla incorrecta,1
+D00784,V014884,2023-08-26,Producto defectuoso,1
+D00785,V002999,2024-06-17,Cambio de opinión,1
+D00786,V016800,2023-05-09,Producto defectuoso,1
+D00787,V012517,2023-12-10,Producto defectuoso,1
+D00788,V005887,2023-01-20,No cumplió expectativas,2
+D00789,V015810,2023-08-08,Cambio de opinión,2
+D00790,V016500,2023-11-10,No cumplió expectativas,1
+D00791,V009626,2024-01-17,Producto dañado en envío,1
+D00792,V008852,2024-10-14,Producto dañado en envío,1
+D00793,V010529,2023-01-06,Producto dañado en envío,1
+D00794,V010507,2024-05-17,Producto dañado en envío,1
+D00795,V005810,2024-02-24,No cumplió expectativas,1
+D00796,V002863,2023-09-02,Producto dañado en envío,1
+D00797,V006953,2024-07-13,No cumplió expectativas,2
+D00798,V005918,2023-09-04,Producto defectuoso,3
+D00799,V007827,2023-12-22,Talla incorrecta,1
+D00800,V003073,2023-10-09,No cumplió expectativas,2
+D00801,V009256,2024-01-03,Talla incorrecta,1
+D00802,V007206,2023-07-15,Talla incorrecta,1
+D00803,V017860,2024-12-09,Talla incorrecta,1
+D00804,V005091,2023-12-20,Producto defectuoso,1
+D00805,V005233,2023-04-17,Cambio de opinión,1
+D00806,V001874,2023-11-26,Cambio de opinión,1
+D00807,V015309,2023-12-02,Producto defectuoso,1
+D00808,V016195,2023-01-27,Talla incorrecta,1
+D00809,V017105,2023-05-10,Producto defectuoso,3
+D00810,V010056,2024-09-09,Producto defectuoso,2

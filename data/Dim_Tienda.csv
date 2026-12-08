@@ -1,0 +1,11 @@
+TiendaID,Nombre,Region,Tipo,Metros2
+T01,Multiplaza Panamá,Panamá,Física,850.0
+T02,Albrook Mall,Panamá,Física,1200.0
+T03,Metromall,Panamá Este,Física,700.0
+T04,Westland Mall,Panamá Oeste,Física,650.0
+T05,David Centro,Chiriquí,Física,500.0
+T06,Santiago Plaza,Veraguas,Física,380.0
+T07,Colón Centro,Colón,Física,420.0
+T08,La Chorrera,Panamá Oeste,Física,400.0
+T09,Chitré Plaza,Herrera,Física,350.0
+T10,Tienda Online,Nacional,Online,
