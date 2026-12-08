@@ -103,8 +103,13 @@ El código completo está en [`docs/medidas_dax.md`](docs/medidas_dax.md).
 .
 ├── Dashboard_Retail_Panama.pbix   # el reporte
 ├── data/                          # datasets en CSV y Excel
-├── docs/medidas_dax.md            # todas las medidas DAX documentadas
-├── scripts/generar_dataset.py     # generador del dataset sintético
+├── assets/fondo_vangogh.png       # fondo de las páginas del reporte
+├── docs/
+│   ├── medidas_dax.md             # todas las medidas DAX documentadas
+│   └── img/                       # capturas de las seis páginas
+├── scripts/
+│   ├── generar_dataset.py         # generador del dataset sintético
+│   └── generar_fondo.py           # generador del fondo de pinceladas
 └── theme/Tema_Retail.json         # tema de colores
 ```
 
